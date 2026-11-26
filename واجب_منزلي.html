@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>تَمَارِينُ أَدَوَاتِ الِاسْتِفْهَامِ — المُسْتَوَى A1</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+
+        :root {
+            --bg-color: #f1f5f9;
+            --card-bg: #ffffff;
+            --primary: #1e3a8a;
+            --accent: #0d9488;
+            --secondary: #f59e0b;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --success: #16a34a;
+            --error: #dc2626;
+            --shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 16px 12px 40px 12px;
+            direction: rtl;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 24px 18px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        @media (min-width: 640px) {
+            body { padding: 32px 20px; }
+            .container { padding: 36px 32px; }
+        }
+
+        h1 {
+            color: var(--primary);
+            text-align: center;
+            font-size: clamp(1.5rem, 5vw, 2.1rem);
+            margin: 0 0 8px 0;
+            font-weight: 800;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: clamp(0.95rem, 3.5vw, 1.1rem);
+            margin: 0 0 24px 0;
+        }
+
+        h2 {
+            color: var(--primary);
+            border-bottom: 3px solid var(--accent);
+            padding-bottom: 8px;
+            font-size: clamp(1.2rem, 4.2vw, 1.45rem);
+            margin-top: 34px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .section-desc {
+            color: var(--text-muted);
+            font-size: 0.98rem;
+            margin-bottom: 16px;
+        }
+
+        /* EXERCISE 1: MATCHING */
+        .match-row {
+            display: flex;
+            flex-direction: column;
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            padding: 14px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            gap: 10px;
+        }
+
+        .match-top {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .match-answer {
+            font-size: 1.1rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        select {
+            font-family: 'Cairo', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            padding: 8px 12px;
+            min-height: 44px;
+            border: 2px solid #94a3b8;
+            border-radius: 10px;
+            background: white;
+            cursor: pointer;
+            min-width: 165px;
+        }
+
+        /* EXERCISE 2: WORD BUILDER */
+        .builder-box {
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            padding: 14px;
+            border-radius: 14px;
+            margin-bottom: 16px;
+        }
+
+        .builder-clue {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .drop-zone {
+            min-height: 50px;
+            background: #ffffff;
+            border: 2px dashed var(--accent);
+            border-radius: 10px;
+            padding: 8px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .word-bank {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .word-chip {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 8px 14px;
+            min-height: 40px;
+            border-radius: 20px;
+            font-family: 'Cairo', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.1s, background 0.2s;
+        }
+
+        .word-chip:active { transform: scale(0.95); }
+
+        .drop-zone .word-chip {
+            background: var(--secondary);
+            color: #1e293b;
+            font-weight: 700;
+        }
+
+        /* EXERCISE 3: CHAT BUBBLES */
+        .chat-box {
+            background: #f1f5f9;
+            border: 1.5px solid #cbd5e1;
+            padding: 14px;
+            border-radius: 14px;
+            margin-bottom: 14px;
+        }
+
+        .chat-bubble-answer {
+            background: #dcfce7;
+            color: #14532d;
+            padding: 10px 16px;
+            border-radius: 16px 16px 0 16px;
+            display: inline-block;
+            font-size: 1.08rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .chat-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .chat-btn {
+            background: white;
+            border: 2px solid #cbd5e1;
+            padding: 9px 14px;
+            min-height: 44px;
+            border-radius: 22px;
+            font-family: 'Cairo', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .chat-btn.selected {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        /* INLINE CORRECTION STYLING */
+        .correction-note {
+            display: none;
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px dashed #cbd5e1;
+            font-size: 0.98rem;
+            font-weight: 700;
+            line-height: 1.6;
+        }
+
+        .wrong-text {
+            color: var(--error);
+            text-decoration: line-through;
+            background: #fee2e2;
+            padding: 2px 8px;
+            border-radius: 6px;
+            margin-left: 8px;
+            display: inline-block;
+        }
+
+        .right-text {
+            color: var(--success);
+            background: #dcfce7;
+            padding: 2px 8px;
+            border-radius: 6px;
+            display: inline-block;
+        }
+
+        .correct-border {
+            border-color: var(--success) !important;
+            background-color: #f0fdf4 !important;
+        }
+
+        .wrong-border {
+            border-color: var(--error) !important;
+            background-color: #fef2f2 !important;
+        }
+
+        .chat-btn.wrong-choice {
+            background: #fee2e2 !important;
+            border-color: var(--error) !important;
+            color: var(--error) !important;
+            text-decoration: line-through;
+        }
+
+        .chat-btn.right-choice {
+            background: #dcfce7 !important;
+            border-color: var(--success) !important;
+            color: #14532d !important;
+            font-weight: 800;
+        }
+
+        /* BOTTOM ACTION BAR */
+        .action-panel {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 2px solid #e2e8f0;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+
+        @media (min-width: 560px) {
+            .action-panel {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .btn-main {
+            border: none;
+            padding: 14px 20px;
+            min-height: 52px;
+            font-family: 'Cairo', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 800;
+            border-radius: 14px;
+            cursor: pointer;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+            transition: transform 0.15s, opacity 0.2s;
+        }
+        .btn-main:active { transform: scale(0.97); }
+        .btn-main:disabled { opacity: 0.65; cursor: wait; }
+
+        .btn-score {
+            background: linear-gradient(135deg, #1e3a8a, #0d9488);
+        }
+
+        .btn-pdf {
+            background: linear-gradient(135deg, #f59e0b, #e11d48);
+        }
+
+        /* SCORE BANNER */
+        .score-banner {
+            display: none;
+            margin-top: 18px;
+            padding: 18px;
+            border-radius: 14px;
+            text-align: center;
+            font-size: 1.25rem;
+            font-weight: 800;
+            background: #eff6ff;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+
+        /* SOCIAL SHARE PANEL */
+        .share-box {
+            display: none;
+            margin-top: 18px;
+            background: #f8fafc;
+            border: 2px solid #0d9488;
+            border-radius: 16px;
+            padding: 18px;
+            text-align: center;
+        }
+
+        .share-title {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 6px;
+        }
+
+        .share-sub {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+        }
+
+        .social-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 10px;
+        }
+
+        .social-btn {
+            border: none;
+            padding: 11px 12px;
+            min-height: 46px;
+            border-radius: 12px;
+            font-family: 'Cairo', sans-serif;
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: white;
+            cursor: pointer;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+        .social-btn:active { transform: scale(0.96); }
+
+        .bg-wa { background: #25D366; }
+        .bg-tg { background: #0088cc; }
+        .bg-mail { background: #475569; }
+        .bg-native { background: #7c3aed; }
+    </style>
+</head>
+<body>
+
+<div class="container" id="worksheetArea">
+    <h1>📝 تَمَارِينُ أَدَوَاتِ الِاسْتِفْهَامِ (A1)</h1>
+    <p class="subtitle">أَيْنَ • مَتَى • كَيْفَ • مَنْ • مَاذَا • لِمَاذَا</p>
+
+    <h2><span>🧩</span> ١. التَّمْرِينُ الأَوَّلُ: صِلِ الجَوَابَ بِالأَدَاةِ المُنَاسِبَةِ</h2>
+    <p class="section-desc">اِقْرَأِ الجَوَابَ ثُمَّ اخْتَرْ أَدَاةَ الِاسْتِفْهَامِ الصَّحِيحَةَ:</p>
+
+    <div id="ex1">
+        <div class="match-row" data-ans="أَيْنَ">
+            <div class="match-top">
+                <div class="match-answer"><span>🏫</span> ١. فِي المَدْرَسَةِ الجَدِيدَةِ.</div>
+                <select>
+                    <option value="">-- اِخْتَرِ الأَدَاةَ --</option>
+                    <option value="أَيْنَ">أَيْنَ؟ 📍</option>
+                    <option value="مَتَى">مَتَى؟ ⏰</option>
+                    <option value="مَنْ">مَنْ؟ 👤</option>
+                </select>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="match-row" data-ans="مَتَى">
+            <div class="match-top">
+                <div class="match-answer"><span>🌙</span> ٢. فِي المَسَاءِ بَعْدَ العَمَلِ.</div>
+                <select>
+                    <option value="">-- اِخْتَرِ الأَدَاةَ --</option>
+                    <option value="كَيْفَ">كَيْفَ؟ 🚗</option>
+                    <option value="مَتَى">مَتَى؟ ⏰</option>
+                    <option value="مَاذَا">مَاذَا؟ 🍎</option>
+                </select>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="match-row" data-ans="كَيْفَ">
+            <div class="match-top">
+                <div class="match-answer"><span>✈️</span> ٣. بِالطَّائِرَةِ السَّرِيعَةِ.</div>
+                <select>
+                    <option value="">-- اِخْتَرِ الأَدَاةَ --</option>
+                    <option value="لِمَاذَا">لِمَاذَا؟ 💡</option>
+                    <option value="أَيْنَ">أَيْنَ؟ 📍</option>
+                    <option value="كَيْفَ">كَيْفَ؟ 🚗</option>
+                </select>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="match-row" data-ans="مَنْ">
+            <div class="match-top">
+                <div class="match-answer"><span>👨‍⚕️</span> ٤. هَذَا الطَّبِيبُ سَامِي.</div>
+                <select>
+                    <option value="">-- اِخْتَرِ الأَدَاةَ --</option>
+                    <option value="مَنْ">مَنْ؟ 👤</option>
+                    <option value="مَاذَا">مَاذَا؟ 🍎</option>
+                    <option value="مَتَى">مَتَى؟ ⏰</option>
+                </select>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="match-row" data-ans="مَاذَا">
+            <div class="match-top">
+                <div class="match-answer"><span>📖</span> ٥. أَقْرَأُ كِتَابًا مُفِيدًا.</div>
+                <select>
+                    <option value="">-- اِخْتَرِ الأَدَاةَ --</option>
+                    <option value="أَيْنَ">أَيْنَ؟ 📍</option>
+                    <option value="مَاذَا">مَاذَا؟ 🍎</option>
+                    <option value="كَيْفَ">كَيْفَ؟ 🚗</option>
+                </select>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="match-row" data-ans="لِمَاذَا">
+            <div class="match-top">
+                <div class="match-answer"><span>😴</span> ٦. لِأَنَّنِي تَعْبَانُ جِدًّا.</div>
+                <select>
+                    <option value="">-- اِخْتَرِ الأَدَاةَ --</option>
+                    <option value="مَنْ">مَنْ؟ 👤</option>
+                    <option value="مَتَى">مَتَى؟ ⏰</option>
+                    <option value="لِمَاذَا">لِمَاذَا؟ 💡</option>
+                </select>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+    </div>
+
+    <h2><span>🧱</span> ٢. التَّمْرِينُ الثَّانِي: رَتِّبِ الكَلِمَاتِ لِتَكْوِينِ سُؤَالٍ</h2>
+    <p class="section-desc">اِضْغَطْ عَلَى الكَلِمَاتِ بِالتَّرْتِيبِ الصَّحِيحِ (وَاِضْغَطْ عَلَيْهَا مَرَّةً أُخْرَى لِإِرْجَاعِهَا):</p>
+
+    <div id="ex2">
+        <div class="builder-box" data-target="أَيْنَ يَلْعَبُ الوَلَدُ ؟">
+            <div class="builder-clue">١. 📍 أَيْنَ — السُّؤَالُ عَنِ المَكَانِ (Where does the boy play?):</div>
+            <div class="drop-zone"></div>
+            <div class="word-bank">
+                <button type="button" class="word-chip" onclick="moveWord(this)">الوَلَدُ</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">؟</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">أَيْنَ</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">يَلْعَبُ</button>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="builder-box" data-target="مَتَى تَشْرَبُ الشَّايَ ؟">
+            <div class="builder-clue">٢. ⏰ مَتَى — السُّؤَالُ عَنِ الزَّمَانِ (When do you drink tea?):</div>
+            <div class="drop-zone"></div>
+            <div class="word-bank">
+                <button type="button" class="word-chip" onclick="moveWord(this)">الشَّايَ</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">مَتَى</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">؟</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">تَشْرَبُ</button>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="builder-box" data-target="كَيْفَ تَذْهَبُ إِلَى السُّوقِ ؟">
+            <div class="builder-clue">٣. 🚌 كَيْفَ — السُّؤَالُ عَنِ الطَّرِيقَةِ (How do you go to the market?):</div>
+            <div class="drop-zone"></div>
+            <div class="word-bank">
+                <button type="button" class="word-chip" onclick="moveWord(this)">السُّوقِ</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">كَيْفَ</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">إِلَى</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">؟</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">تَذْهَبُ</button>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="builder-box" data-target="مَنْ يَسْكُنُ هُنَا ؟">
+            <div class="builder-clue">٤. 👤 مَنْ — السُّؤَالُ عَنِ الشَّخْصِ (Who lives here?):</div>
+            <div class="drop-zone"></div>
+            <div class="word-bank">
+                <button type="button" class="word-chip" onclick="moveWord(this)">هُنَا</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">؟</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">مَنْ</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">يَسْكُنُ</button>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="builder-box" data-target="مَاذَا تَأْكُلُ فِي الفَطُورِ ؟">
+            <div class="builder-clue">٥. 🍳 مَاذَا — السُّؤَالُ عَنِ الطَّعَامِ (What do you eat for breakfast?):</div>
+            <div class="drop-zone"></div>
+            <div class="word-bank">
+                <button type="button" class="word-chip" onclick="moveWord(this)">الفَطُورِ</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">مَاذَا</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">فِي</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">؟</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">تَأْكُلُ</button>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="builder-box" data-target="لِمَاذَا تَتَعَلَّمُ اللُّغَةَ العَرَبِيَّةَ ؟">
+            <div class="builder-clue">٦. 💡 لِمَاذَا — السُّؤَالُ عَنِ السَّبَبِ (Why do you learn the Arabic language?):</div>
+            <div class="drop-zone"></div>
+            <div class="word-bank">
+                <button type="button" class="word-chip" onclick="moveWord(this)">العَرَبِيَّةَ</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">لِمَاذَا</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">؟</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">اللُّغَةَ</button>
+                <button type="button" class="word-chip" onclick="moveWord(this)">تَتَعَلَّمُ</button>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+    </div>
+
+    <h2><span>💬</span> ٣. التَّمْرِينُ الثَّالِثُ: اِخْتَرِ السُّؤَالَ المُنَاسِبَ فِي المُحَادَثَةِ</h2>
+    <p class="section-desc">اُنْظُرْ إِلَى جَوَابِ صَدِيقِكَ وَاخْتَرِ السُّؤَالَ الصَّحِيحَ:</p>
+
+    <div id="ex3">
+        <div class="chat-box" data-correct="q2">
+            <div class="chat-bubble-answer">١. 🏠 صَدِيقُكَ: "أَسْكُنُ فِي مَدِينَةِ الرِّيَاضِ." 🇸🇦</div>
+            <div class="chat-options">
+                <button type="button" class="chat-btn" data-val="q1" onclick="selectChat(this)">مَتَى تَسْكُنُ؟ ⏰</button>
+                <button type="button" class="chat-btn" data-val="q2" onclick="selectChat(this)">أَيْنَ تَسْكُنُ؟ 📍</button>
+                <button type="button" class="chat-btn" data-val="q3" onclick="selectChat(this)">مَنْ تَسْكُنُ؟ 👤</button>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="chat-box" data-correct="q1">
+            <div class="chat-bubble-answer">٢. 🚌 صَدِيقُكَ: "تَصِلُ الحَافِلَةُ فِي السَّاعَةِ الثَّامِنَةِ." 🕗</div>
+            <div class="chat-options">
+                <button type="button" class="chat-btn" data-val="q1" onclick="selectChat(this)">مَتَى تَصِلُ الحَافِلَةُ؟ ⏰</button>
+                <button type="button" class="chat-btn" data-val="q2" onclick="selectChat(this)">أَيْنَ تَصِلُ الحَافِلَةُ؟ 📍</button>
+                <button type="button" class="chat-btn" data-val="q3" onclick="selectChat(this)">مَاذَا تَصِلُ الحَافِلَةُ؟ 🍎</button>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="chat-box" data-correct="q3">
+            <div class="chat-bubble-answer">٣. ☀️ صَدِيقُكَ: "الجَوُّ جَمِيلٌ وَمُشْمِسٌ اليَوْمَ!" 🌤️</div>
+            <div class="chat-options">
+                <button type="button" class="chat-btn" data-val="q1" onclick="selectChat(this)">مَنْ الجَوُّ اليَوْمَ؟ 👤</button>
+                <button type="button" class="chat-btn" data-val="q2" onclick="selectChat(this)">أَيْنَ الجَوُّ اليَوْمَ؟ 📍</button>
+                <button type="button" class="chat-btn" data-val="q3" onclick="selectChat(this)">كَيْفَ الجَوُّ اليَوْمَ؟ 🌡️</button>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="chat-box" data-correct="q1">
+            <div class="chat-bubble-answer">٤. 👩‍⚕️ صَدِيقُكَ: "هَذِهِ أُخْتِي سَارَةُ." 🌸</div>
+            <div class="chat-options">
+                <button type="button" class="chat-btn" data-val="q1" onclick="selectChat(this)">مَنْ هَذِهِ؟ 👤</button>
+                <button type="button" class="chat-btn" data-val="q2" onclick="selectChat(this)">مَتَى هَذِهِ؟ ⏰</button>
+                <button type="button" class="chat-btn" data-val="q3" onclick="selectChat(this)">كَيْفَ هَذِهِ؟ 🚗</button>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="chat-box" data-correct="q2">
+            <div class="chat-bubble-answer">٥. 👜 صَدِيقُكَ: "أَشْتَرِي حَقِيبَةً جَدِيدَةً." 🛍️</div>
+            <div class="chat-options">
+                <button type="button" class="chat-btn" data-val="q1" onclick="selectChat(this)">أَيْنَ تَشْتَرِي؟ 📍</button>
+                <button type="button" class="chat-btn" data-val="q2" onclick="selectChat(this)">مَاذَا تَشْتَرِي؟ 🛒</button>
+                <button type="button" class="chat-btn" data-val="q3" onclick="selectChat(this)">مَنْ تَشْتَرِي؟ 👤</button>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+
+        <div class="chat-box" data-correct="q3">
+            <div class="chat-bubble-answer">٦. 💧 صَدِيقُكَ: "لِأَنَّنِي عَطْشَانُ جِدًّا!" 🥤</div>
+            <div class="chat-options">
+                <button type="button" class="chat-btn" data-val="q1" onclick="selectChat(this)">مَتَى تَشْرَبُ المَاءَ؟ ⏰</button>
+                <button type="button" class="chat-btn" data-val="q2" onclick="selectChat(this)">أَيْنَ تَشْرَبُ المَاءَ؟ 📍</button>
+                <button type="button" class="chat-btn" data-val="q3" onclick="selectChat(this)">لِمَاذَا تَشْرَبُ المَاءَ؟ 💡</button>
+            </div>
+            <div class="correction-note"></div>
+        </div>
+    </div>
+
+    <div id="scoreBanner" class="score-banner"></div>
+
+    <div class="action-panel">
+        <button type="button" class="btn-main btn-score" onclick="showScoreAndCorrect()">
+            <span>📊</span> عَرْضُ النَّتِيجَةِ وَالتَّصْحِيحِ (Show Score)
+        </button>
+        <button type="button" class="btn-main btn-pdf" id="pdfBtn" onclick="savePdfAndShare()">
+            <span>📥</span> حَفْظُ PDF وَإِرْسَالُهُ (Save &amp; Send)
+        </button>
+    </div>
+
+    <div id="shareBox" class="share-box">
+        <div class="share-title">✅ تَمَّ حَفْظُ مَلَفِّ PDF عَلَى جِهَازِكَ!</div>
+        <div class="share-sub">اِخْتَرِ التَّطْبِيقَ لِإِرْسَالِ المَلَفِّ إِلَى مُعَلِّمِكَ:</div>
+        <div class="social-grid">
+            <button type="button" class="social-btn bg-native" onclick="nativeShareFile()">
+                📤 مُشَارَكَةُ المَلَفِّ مُبَاشَرَةً
+            </button>
+            <a class="social-btn bg-wa" id="waShareLink" href="#" target="_blank" rel="noopener">
+                💬 وَاتْسَاب (WhatsApp)
+            </a>
+            <a class="social-btn bg-tg" id="tgShareLink" href="#" target="_blank" rel="noopener">
+                ✈️ تِيلِيجْرَام (Telegram)
+            </a>
+            <a class="social-btn bg-mail" id="mailShareLink" href="#">
+                ✉️ البَرِيدُ الإِلِكْتُرُونِيُّ
+            </a>
+        </div>
+    </div>
+</div>
+
+<script>
+    let generatedPdfBlob = null;
+    const generatedPdfName = 'Arabic_Questions_Worksheet_A1.pdf';
+    let lastScoreSummary = '';
+
+    function moveWord(btn) {
+        const box = btn.closest('.builder-box');
+        const dropZone = box.querySelector('.drop-zone');
+        const wordBank = box.querySelector('.word-bank');
+        if (btn.parentElement === wordBank) {
+            dropZone.appendChild(btn);
+        } else {
+            wordBank.appendChild(btn);
+        }
+    }
+
+    function selectChat(btn) {
+        const box = btn.closest('.chat-box');
+        box.querySelectorAll('.chat-btn').forEach(b => b.classList.remove('selected'));
+        btn.classList.add('selected');
+    }
+
+    function showScoreAndCorrect() {
+        let score = 0;
+        const total = 18;
+
+        // Exercise 1
+        document.querySelectorAll('#ex1 .match-row').forEach(row => {
+            const sel = row.querySelector('select');
+            const correctAns = row.getAttribute('data-ans');
+            const note = row.querySelector('.correction-note');
+            const userVal = sel.value;
+
+            if (userVal === correctAns) {
+                score++;
+                row.classList.remove('wrong-border');
+                row.classList.add('correct-border');
+                note.style.display = 'block';
+                note.innerHTML = `<span class="right-text">✔️ إِجَابَةٌ صَحِيحَةٌ: ${correctAns}؟</span>`;
+            } else {
+                row.classList.remove('correct-border');
+                row.classList.add('wrong-border');
+                const wrongLabel = userVal ? `${userVal}؟` : 'لَمْ تَخْتَرْ إِجَابَةً';
+                note.style.display = 'block';
+                note.innerHTML = `<span class="wrong-text">✖ ${wrongLabel}</span> <span class="right-text">✔ الصَّحِيحُ: ${correctAns}؟</span>`;
+            }
+        });
+
+        // Exercise 2
+        document.querySelectorAll('#ex2 .builder-box').forEach(box => {
+            const target = box.getAttribute('data-target');
+            const dropZone = box.querySelector('.drop-zone');
+            const note = box.querySelector('.correction-note');
+            const words = Array.from(dropZone.querySelectorAll('.word-chip')).map(b => b.textContent.trim());
+            const sentence = words.join(' ');
+
+            if (sentence === target) {
+                score++;
+                box.classList.remove('wrong-border');
+                box.classList.add('correct-border');
+                note.style.display = 'block';
+                note.innerHTML = `<span class="right-text">✔️ تَرْتِيبٌ صَحِيحٌ: ${target}</span>`;
+            } else {
+                box.classList.remove('correct-border');
+                box.classList.add('wrong-border');
+                const wrongLabel = sentence ? sentence : 'لَمْ تُرَتِّبِ الكَلِمَاتِ';
+                note.style.display = 'block';
+                note.innerHTML = `<span class="wrong-text">✖ ${wrongLabel}</span> <span class="right-text">✔ الصَّحِيحُ: ${target}</span>`;
+            }
+        });
+
+        // Exercise 3
+        document.querySelectorAll('#ex3 .chat-box').forEach(box => {
+            const correctVal = box.getAttribute('data-correct');
+            const selected = box.querySelector('.chat-btn.selected');
+            const correctBtn = box.querySelector(`.chat-btn[data-val="${correctVal}"]`);
+            const note = box.querySelector('.correction-note');
+
+            box.querySelectorAll('.chat-btn').forEach(b => {
+                b.classList.remove('wrong-choice', 'right-choice');
+            });
+
+            if (selected && selected.getAttribute('data-val') === correctVal) {
+                score++;
+                box.classList.remove('wrong-border');
+                box.classList.add('correct-border');
+                selected.classList.add('right-choice');
+                note.style.display = 'block';
+                note.innerHTML = `<span class="right-text">✔️ إِجَابَةٌ صَحِيحَةٌ!</span>`;
+            } else {
+                box.classList.remove('correct-border');
+                box.classList.add('wrong-border');
+                if (selected) selected.classList.add('wrong-choice');
+                if (correctBtn) correctBtn.classList.add('right-choice');
+
+                const wrongLabel = selected ? selected.textContent.trim() : 'لَمْ تَخْتَرْ سُؤَالًا';
+                const rightLabel = correctBtn ? correctBtn.textContent.trim() : '';
+                note.style.display = 'block';
+                note.innerHTML = `<span class="wrong-text">✖ ${wrongLabel}</span> <span class="right-text">✔ الصَّحِيحُ: ${rightLabel}</span>`;
+            }
+        });
+
+        lastScoreSummary = `النَّتِيجَةُ: ${score} / ${total}`;
+
+        const banner = document.getElementById('scoreBanner');
+        banner.style.display = 'block';
+        banner.innerHTML = `🏆 ${lastScoreSummary}`;
+        banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+        return { score, total };
+    }
+
+    // Wrap text in RTL on a canvas
+    function wrapArabicText(ctx, text, maxWidth) {
+        const words = text.split(' ');
+        const lines = [];
+        let currentLine = '';
+        for (let i = 0; i < words.length; i++) {
+            const testLine = currentLine ? currentLine + ' ' + words[i] : words[i];
+            if (ctx.measureText(testLine).width > maxWidth && currentLine) {
+                lines.push(currentLine);
+                currentLine = words[i];
+            } else {
+                currentLine = testLine;
+            }
+        }
+        if (currentLine) lines.push(currentLine);
+        return lines;
+    }
+
+    function drawRoundRect(ctx, x, y, w, h, r, fill, stroke) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.lineTo(x + w - r, y);
+        ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+        ctx.lineTo(x + w, y + h - r);
+        ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+        ctx.lineTo(x + r, y + h);
+        ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+        ctx.lineTo(x, y + r);
+        ctx.quadraticCurveTo(x, y, x + r, y);
+        ctx.closePath();
+        if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+        if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = 2; ctx.stroke(); }
+    }
+
+    // Build high-res Arabic report pages using native Canvas (works offline & preserves full Arabic script, strikethroughs & colors)
+    function renderFullWorksheetPages(scoreInfo) {
+        const items = [];
+
+        // Section 1 data
+        items.push({ type: 'section', title: '١. التَّمْرِينُ الأَوَّلُ: صِلِ الجَوَابَ بِالأَدَاةِ المُنَاسِبَةِ' });
+        document.querySelectorAll('#ex1 .match-row').forEach(row => {
+            const prompt = row.querySelector('.match-answer').textContent.trim();
+            const selVal = row.querySelector('select').value;
+            const correctAns = row.getAttribute('data-ans');
+            const isOk = selVal === correctAns;
+            items.push({
+                type: 'item',
+                prompt: prompt,
+                studentText: selVal ? `${selVal}؟` : 'لَمْ يَخْتَرْ إِجَابَةً',
+                correctText: `${correctAns}؟`,
+                isCorrect: isOk
+            });
+        });
+
+        // Section 2 data
+        items.push({ type: 'section', title: '٢. التَّمْرِينُ الثَّانِي: رَتِّبِ الكَلِمَاتِ لِتَكْوِينِ سُؤَالٍ' });
+        document.querySelectorAll('#ex2 .builder-box').forEach(box => {
+            const prompt = box.querySelector('.builder-clue').textContent.trim();
+            const target = box.getAttribute('data-target');
+            const words = Array.from(box.querySelectorAll('.drop-zone .word-chip')).map(b => b.textContent.trim());
+            const sentence = words.join(' ');
+            const isOk = sentence === target;
+            items.push({
+                type: 'item',
+                prompt: prompt,
+                studentText: sentence ? sentence : 'لَمْ يُرَتِّبِ الكَلِمَاتِ',
+                correctText: target,
+                isCorrect: isOk
+            });
+        });
+
+        // Section 3 data
+        items.push({ type: 'section', title: '٣. التَّمْرِينُ الثَّالِثُ: اِخْتَرِ السُّؤَالَ المُنَاسِبَ فِي المُحَادَثَةِ' });
+        document.querySelectorAll('#ex3 .chat-box').forEach(box => {
+            const prompt = box.querySelector('.chat-bubble-answer').textContent.trim();
+            const correctVal = box.getAttribute('data-correct');
+            const selected = box.querySelector('.chat-btn.selected');
+            const correctBtn = box.querySelector(`.chat-btn[data-val="${correctVal}"]`);
+            const isOk = selected && selected.getAttribute('data-val') === correctVal;
+            items.push({
+                type: 'item',
+                prompt: prompt,
+                studentText: selected ? selected.textContent.trim() : 'لَمْ يَخْتَرْ سُؤَالًا',
+                correctText: correctBtn ? correctBtn.textContent.trim() : '',
+                isCorrect: isOk
+            });
+        });
+
+        const pageW = 1240;
+        const pageH = 1754; // A4 proportion
+        const margin = 70;
+        const contentW = pageW - margin * 2;
+        const pages = [];
+
+        function createPage(isFirst) {
+            const canvas = document.createElement('canvas');
+            canvas.width = pageW;
+            canvas.height = pageH;
+            const ctx = canvas.getContext('2d');
+            ctx.direction = 'rtl';
+            ctx.textAlign = 'right';
+            ctx.textBaseline = 'middle';
+
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(0, 0, pageW, pageH);
+
+            let y = margin;
+            if (isFirst) {
+                drawRoundRect(ctx, margin, y, contentW, 145, 20, '#eff6ff', '#1e3a8a');
+                ctx.fillStyle = '#1e3a8a';
+                ctx.font = 'bold 38px Cairo, Tahoma, Arial, sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText('تَمَارِينُ أَدَوَاتِ الِاسْتِفْهَامِ (A1) — وَرَقَةُ الإِجَابَةِ', pageW / 2, y + 48);
+
+                ctx.fillStyle = '#0d9488';
+                ctx.font = 'bold 34px Cairo, Tahoma, Arial, sans-serif';
+                ctx.fillText(`النَّتِيجَةُ النِّهَائِيَّةُ: ${scoreInfo.score} / ${scoreInfo.total}`, pageW / 2, y + 106);
+
+                ctx.textAlign = 'right';
+                y += 175;
+            }
+            return { canvas, ctx, y };
+        }
+
+        let current = createPage(true);
+
+        items.forEach(entry => {
+            const ctx = current.ctx;
+            if (entry.type === 'section') {
+                if (current.y + 190 > pageH - margin) {
+                    pages.push(current.canvas);
+                    current = createPage(false);
+                }
+                const c = current.ctx;
+                c.fillStyle = '#1e3a8a';
+                c.font = 'bold 28px Cairo, Tahoma, Arial, sans-serif';
+                c.fillText(entry.title, pageW - margin, current.y + 24);
+                c.strokeStyle = '#0d9488';
+                c.lineWidth = 4;
+                c.beginPath();
+                c.moveTo(margin, current.y + 50);
+                c.lineTo(pageW - margin, current.y + 50);
+                c.stroke();
+                current.y += 68;
+            } else {
+                ctx.font = 'bold 24px Cairo, Tahoma, Arial, sans-serif';
+                const promptLines = wrapArabicText(ctx, entry.prompt, contentW - 44);
+                const boxH = entry.isCorrect ? (44 + promptLines.length * 36 + 44) : (44 + promptLines.length * 36 + 88);
+
+                if (current.y + boxH > pageH - margin) {
+                    pages.push(current.canvas);
+                    current = createPage(false);
+                }
+
+                const c = current.ctx;
+                const fill = entry.isCorrect ? '#f0fdf4' : '#fef2f2';
+                const border = entry.isCorrect ? '#16a34a' : '#dc2626';
+                drawRoundRect(c, margin, current.y, contentW, boxH, 14, fill, border);
+
+                let innerY = current.y + 30;
+                c.fillStyle = '#1e293b';
+                c.font = 'bold 24px Cairo, Tahoma, Arial, sans-serif';
+                promptLines.forEach(line => {
+                    c.fillText(line, pageW - margin - 22, innerY);
+                    innerY += 36;
+                });
+
+                if (entry.isCorrect) {
+                    c.fillStyle = '#15803d';
+                    c.font = 'bold 23px Cairo, Tahoma, Arial, sans-serif';
+                    c.fillText(`✔ إِجَابَةُ الطَّالِبِ (صَحِيحَةٌ): ${entry.studentText}`, pageW - margin - 22, innerY + 6);
+                } else {
+                    const wrongStr = `✖ إِجَابَةُ الطَّالِبِ: ${entry.studentText}`;
+                    c.fillStyle = '#dc2626';
+                    c.font = 'bold 23px Cairo, Tahoma, Arial, sans-serif';
+                    c.fillText(wrongStr, pageW - margin - 22, innerY + 6);
+
+                    // Draw red strikethrough line across student's wrong answer
+                    const textW = c.measureText(wrongStr).width;
+                    c.strokeStyle = '#dc2626';
+                    c.lineWidth = 3;
+                    c.beginPath();
+                    c.moveTo(pageW - margin - 22 - textW, innerY + 6);
+                    c.lineTo(pageW - margin - 22, innerY + 6);
+                    c.stroke();
+
+                    c.fillStyle = '#15803d';
+                    c.fillText(`✔ الإِجَابَةُ الصَّحِيحَةُ: ${entry.correctText}`, pageW - margin - 22, innerY + 48);
+                }
+
+                current.y += boxH + 14;
+            }
+        });
+
+        pages.push(current.canvas);
+        return pages;
+    }
+
+    // Build a multi-page PDF directly from JPEG canvas pages (zero external dependencies)
+    function buildMultiPagePdfBlob(canvases) {
+        const encoder = new TextEncoder();
+        const chunks = [];
+        let offset = 0;
+        const offsets = [0];
+
+        function writeStr(str) {
+            const bytes = encoder.encode(str);
+            chunks.push(bytes);
+            offset += bytes.length;
+        }
+
+        function writeBytes(uint8) {
+            chunks.push(uint8);
+            offset += uint8.length;
+        }
+
+        writeStr('%PDF-1.4\n%\xFF\xFF\xFF\xFF\n');
+
+        const pageCount = canvases.length;
+        // Object layout:
+        // 1: Catalog, 2: Pages
+        // For each page i (0..pageCount-1):
+        //   pageObj = 3 + i*3
+        //   contentObj = 4 + i*3
+        //   imgObj = 5 + i*3
+
+        offsets[1] = offset;
+        writeStr('1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n');
+
+        const kidsList = [];
+        for (let i = 0; i < pageCount; i++) kidsList.push(`${3 + i * 3} 0 R`);
+        offsets[2] = offset;
+        writeStr(`2 0 obj\n<< /Type /Pages /Kids [${kidsList.join(' ')}] /Count ${pageCount} >>\nendobj\n`);
+
+        for (let i = 0; i < pageCount; i++) {
+            const canvas = canvases[i];
+            const dataUrl = canvas.toDataURL('image/jpeg', 0.88);
+            const base64 = dataUrl.split(',')[1];
+            const binStr = atob(base64);
+            const imgBytes = new Uint8Array(binStr.length);
+            for (let b = 0; b < binStr.length; b++) imgBytes[b] = binStr.charCodeAt(b);
+
+            const pageObj = 3 + i * 3;
+            const contentObj = 4 + i * 3;
+            const imgObj = 5 + i * 3;
+
+            offsets[pageObj] = offset;
+            writeStr(`${pageObj} 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /XObject << /Im${i} ${imgObj} 0 R >> >> /Contents ${contentObj} 0 R >>\nendobj\n`);
+
+            const drawCmd = `q 595 0 0 842 0 0 cm /Im${i} Do Q\n`;
+            offsets[contentObj] = offset;
+            writeStr(`${contentObj} 0 obj\n<< /Length ${drawCmd.length} >>\nstream\n${drawCmd}endstream\nendobj\n`);
+
+            offsets[imgObj] = offset;
+            writeStr(`${imgObj} 0 obj\n<< /Type /XObject /Subtype /Image /Width ${canvas.width} /Height ${canvas.height} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${imgBytes.length} >>\nstream\n`);
+            writeBytes(imgBytes);
+            writeStr('\nendstream\nendobj\n');
+        }
+
+        const totalObjs = 3 + pageCount * 3;
+        const xrefStart = offset;
+        writeStr(`xref\n0 ${totalObjs}\n0000000000 65535 f \n`);
+        for (let id = 1; id < totalObjs; id++) {
+            writeStr(String(offsets[id]).padStart(10, '0') + ' 00000 n \n');
+        }
+        writeStr(`trailer\n<< /Size ${totalObjs} /Root 1 0 R >>\nstartxref\n${xrefStart}\n%%EOF`);
+
+        return new Blob(chunks, { type: 'application/pdf' });
+    }
+
+    async function savePdfAndShare() {
+        const pdfBtn = document.getElementById('pdfBtn');
+        pdfBtn.disabled = true;
+
+        try {
+            const result = showScoreAndCorrect();
+            if (document.fonts && document.fonts.ready) {
+                await document.fonts.ready;
+            }
+
+            const pages = renderFullWorksheetPages(result);
+            generatedPdfBlob = buildMultiPagePdfBlob(pages);
+
+            const url = URL.createObjectURL(generatedPdfBlob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = generatedPdfName;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            setTimeout(() => URL.revokeObjectURL(url), 5000);
+
+            const shareText = encodeURIComponent(
+                `السَّلَامُ عَلَيْكُمْ، أَنْهَيْتُ تَمَارِينَ أَدَوَاتِ الِاسْتِفْهَامِ (A1).\n${lastScoreSummary}\n(تَمَّ تَحْمِيلُ مَلَفِّ PDF بِالإِجَابَاتِ وَالتَّصْحِيحِ)`
+            );
+
+            document.getElementById('waShareLink').href = `https://api.whatsapp.com/send?text=${shareText}`;
+            document.getElementById('tgShareLink').href = `https://t.me/share/url?url=${encodeURIComponent(window.location.href)}&text=${shareText}`;
+            document.getElementById('mailShareLink').href = `mailto:?subject=${encodeURIComponent('تَمَارِينُ أَدَوَاتِ الِاسْتِفْهَامِ - ' + lastScoreSummary)}&body=${shareText}`;
+
+            const shareBox = document.getElementById('shareBox');
+            shareBox.style.display = 'block';
+            shareBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } finally {
+            pdfBtn.disabled = false;
+        }
+    }
+
+    async function nativeShareFile() {
+        if (!generatedPdfBlob) {
+            alert('اِضْغَطْ عَلَى زِرِّ حَفْظِ PDF أَوَّلًا.');
+            return;
+        }
+        const file = new File([generatedPdfBlob], generatedPdfName, { type: 'application/pdf' });
+
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+            try {
+                await navigator.share({
+                    title: 'تَمَارِينُ أَدَوَاتِ الِاسْتِفْهَامِ (A1)',
+                    text: lastScoreSummary,
+                    files: [file]
+                });
+            } catch (e) {}
+        } else {
+            alert('تَمَّ تَحْمِيلُ المَلَفِّ فِي مُجَلَّدِ التَّنْزِيلَاتِ (Downloads). يُمْكِنُكَ إِرْفَاقُهُ مُبَاشَرَةً فِي وَاتْسَاب أَوْ تِيلِيجْرَام.');
+        }
+    }
+</script>
+
+</body>
+</html>
