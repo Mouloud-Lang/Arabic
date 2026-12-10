@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="robots" content="noindex, nofollow">
+<title>يَوْمٌ مَشْغُولٌ فِي حَيَاةِ يُوسُفَ</title>
+
+<style>
+:root {
+  --bg-gradient: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+  --surface-paper: #fffdf9;
+  --text-main: #334155;
+  --text-dark: #0f172a;
+  --primary: #1e3a8a;
+  --accent: #047857;
+  --accent-light: rgba(4, 120, 87, 0.08);
+  --border-paper: #dcd1be;
+  --card-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.12), 0 1px 3px rgba(0, 0, 0, 0.02);
+
+  --pos-bg: #dcfce7;
+  --pos-text: #166534;
+  --pro-bg: #e0e7ff;
+  --pro-text: #3730a3;
+  --adj-bg: #fef3c7;
+  --adj-text: #92400e;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Cairo', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  line-height: 1.7;
+  min-height: 100vh;
+  padding: 2rem 1rem 4.5rem 1rem;
+  direction: rtl;
+}
+
+/* Author Signature Badge */
+.author-signature {
+  max-width: 960px;
+  margin: 0 auto 1.25rem auto;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.author-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #3b2d71;
+  color: #facc15;
+  border: 2px solid #b5a676;
+  border-radius: 999px;
+  padding: 7px 20px;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(59, 45, 113, 0.2);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  direction: ltr;
+}
+
+.author-badge:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(59, 45, 113, 0.3);
+}
+
+header {
+  max-width: 960px;
+  margin: 0 auto 2rem auto;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: var(--text-dark);
+  margin-bottom: 0.4rem;
+}
+
+header .ar-sub {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #475569;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* Sticky Progress Bar */
+.scoreboard {
+  position: sticky;
+  top: 12px;
+  z-index: 50;
+  background: rgba(255, 253, 249, 0.96);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border-paper);
+  border-radius: 14px;
+  padding: 0.85rem 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  direction: rtl;
+}
+
+.score-info {
+  font-weight: 800;
+  font-size: 1.02rem;
+  color: var(--text-dark);
+}
+
+.score-info span {
+  color: var(--accent);
+  font-size: 1.2rem;
+  font-weight: 900;
+}
+
+.reset-btn {
+  background: #f1f5f9;
+  color: var(--text-dark);
+  border: 1px solid #cbd5e1;
+  padding: 0.45rem 1rem;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.reset-btn:hover {
+  background: #e2e8f0;
+}
+
+/* Sequential Exercises */
+.exercises-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.exercise-card {
+  background: var(--surface-paper);
+  border: 1px solid var(--border-paper);
+  border-radius: 20px;
+  padding: 2rem 2.25rem;
+  box-shadow: var(--card-shadow);
+}
+
+.ex-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid #ede4d3;
+  direction: rtl;
+}
+
+.ex-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ex-badge {
+  background: #064e3b;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 800;
+  padding: 0.25rem 0.8rem;
+  border-radius: 8px;
+}
+
+.ex-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-dark);
+}
+
+.form-pill {
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 0.25rem 0.85rem;
+  border-radius: 999px;
+}
+
+.pill-pos { background: var(--pos-bg); color: var(--pos-text); }
+.pill-pro { background: var(--pro-bg); color: var(--pro-text); }
+.pill-adj { background: var(--adj-bg); color: var(--adj-text); }
+
+.ex-instruction-ar {
+  direction: rtl;
+  text-align: right;
+  font-size: 1.04rem;
+  color: #1e293b;
+  font-weight: 800;
+  margin-bottom: 0.2rem;
+}
+
+.ex-instruction-en {
+  direction: ltr;
+  text-align: left;
+  font-size: 0.78rem;
+  color: #64748b;
+  font-weight: 500;
+  margin-bottom: 0.9rem;
+}
+
+.word-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+  padding: 0.7rem 0.9rem;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  direction: rtl;
+}
+
+.bank-chip {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+  padding: 2px 10px;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+/* Vertical List of Examples per Exercise */
+.examples-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.example-row {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 0.95rem 1.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  direction: rtl;
+}
+
+.example-row.correct {
+  border-color: #86efac;
+  background-color: #f0fdf4;
+}
+
+.example-row.incorrect {
+  border-color: #fca5a5;
+  background-color: #fef2f2;
+}
+
+.sentence-line {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  flex: 1 1 420px;
+}
+
+.ex-icon {
+  font-size: 1.55rem;
+  flex-shrink: 0;
+}
+
+.write-input {
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0.3rem 0.65rem;
+  font-size: 1.15rem;
+  font-family: inherit;
+  font-weight: 800;
+  color: var(--text-dark);
+  width: 155px;
+  background: #f8fafc;
+  outline: none;
+  direction: rtl;
+  text-align: center;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.write-input:focus {
+  border-color: var(--accent);
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(4, 120, 87, 0.12);
+}
+
+.verb-hint {
+  color: #047857;
+  font-size: 1rem;
+  font-weight: 800;
+  margin: 0 3px;
+}
+
+.action-group {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  direction: rtl;
+}
+
+.status-msg {
+  font-size: 0.88rem;
+  font-weight: 800;
+  min-width: 95px;
+}
+
+.status-msg.ok { color: #15803d; }
+.status-msg.err { color: #b91c1c; }
+
+/* Highlighted resolved text */
+.hl-pos { background: var(--pos-bg); color: var(--pos-text); font-weight: 800; padding: 2px 8px; border-radius: 6px; }
+.hl-pro { background: var(--pro-bg); color: var(--pro-text); font-weight: 800; padding: 2px 8px; border-radius: 6px; }
+
+/* Wrong crossed in red + Correct written next in green */
+.wrong-crossed {
+  color: #dc2626;
+  background: #fee2e2;
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 6px;
+  margin-left: 5px;
+}
+
+.right-correction {
+  color: #15803d;
+  background: #dcfce7;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 6px;
+  border: 1px solid #86efac;
+}
+
+/* =========================================================
+   EXACT BOTTOM ACTION PANEL, SCORE BANNER & SHARE BOX (FROM FILE 1)
+   ========================================================= */
+.bottom-actions-wrap {
+  margin-top: 2.5rem;
+  background: var(--surface-paper);
+  border: 1px solid var(--border-paper);
+  border-radius: 20px;
+  padding: 1.75rem;
+  box-shadow: var(--card-shadow);
+  direction: rtl;
+}
+
+.action-panel {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 560px) {
+  .action-panel {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.btn-main {
+  border: none;
+  padding: 14px 20px;
+  min-height: 54px;
+  font-family: inherit;
+  font-size: 1.08rem;
+  font-weight: 800;
+  border-radius: 14px;
+  cursor: pointer;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+  transition: transform 0.15s, opacity 0.2s;
+}
+.btn-main:active { transform: scale(0.97); }
+.btn-main:disabled { opacity: 0.65; cursor: wait; }
+
+.btn-score {
+  background: linear-gradient(135deg, #1e3a8a, #0d9488);
+}
+
+.btn-pdf {
+  background: linear-gradient(135deg, #f59e0b, #e11d48);
+}
+
+/* SCORE BANNER */
+.score-banner {
+  display: none;
+  margin-top: 18px;
+  padding: 18px;
+  border-radius: 14px;
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 800;
+  background: #eff6ff;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+
+/* FALLBACK SOCIAL SHARE PANEL */
+.share-box {
+  display: none;
+  margin-top: 18px;
+  background: #f8fafc;
+  border: 2px solid #0d9488;
+  border-radius: 16px;
+  padding: 18px;
+  text-align: center;
+}
+
+.share-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.share-sub {
+  font-size: 0.92rem;
+  color: #64748b;
+  margin-bottom: 14px;
+}
+
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.social-btn {
+  border: none;
+  padding: 11px 12px;
+  min-height: 46px;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.social-btn:active { transform: scale(0.96); }
+
+.bg-wa { background: #25D366; }
+.bg-tg { background: #0088cc; }
+.bg-mail { background: #475569; }
+
+@media print {
+  body { background: #ffffff; padding: 0.5rem; }
+  .scoreboard, .action-panel, .share-box, .word-bank { display: none !important; }
+  .exercise-card, .bottom-actions-wrap { box-shadow: none; border: 1px solid #cbd5e1; break-inside: avoid; }
+}
+
+@media (max-width: 640px) {
+  body { padding: 1.25rem 0.75rem 4rem 0.75rem; }
+  header h1 { font-size: 1.65rem; }
+  .exercise-card { padding: 1.35rem 1rem; border-radius: 18px; }
+  .example-row { flex-direction: column; align-items: stretch; gap: 0.6rem; }
+  .sentence-line { flex: 1 1 auto; font-size: 1.12rem; flex-wrap: wrap; }
+  .write-input { width: 100%; max-width: 100%; font-size: 16px; margin: 4px 0; }
+  .action-group { justify-content: flex-end; }
+}
+</style>
+</head>
+<body>
+
+<div class="author-signature">
+  <a class="author-badge" href="https://t.me/MMouloud" target="_blank" rel="noopener noreferrer">✍️ Автор: Молуд Атмани</a>
+</div>
+
+<header>
+  <h1>يَوْمٌ مَشْغُولٌ فِي حَيَاةِ يُوسُفَ</h1>
+  <p class="ar-sub">أَكْمِلِ التَّمَارِينَ الخَمْسَةَ التَّالِيَةَ، ثُمَّ تَحَقَّقْ مِنْ نَتِيجَتِكَ فِي الأَسْفَلِ.</p>
+</header>
+
+<main>
+  <!-- STICKY SCOREBOARD -->
+  <div class="scoreboard">
+    <div class="score-info">الإِجَابَاتُ الصَّحِيحَةُ: <span id="score-count">0</span> / 30</div>
+    <button type="button" class="reset-btn" onclick="resetAll()">↺ إِعَادَةُ التَّمَارِينِ</button>
+  </div>
+
+  <!-- 5 SEQUENTIAL HOMEWORK EXERCISES -->
+  <div class="exercises-stack" id="exercises-stack"></div>
+
+  <!-- EXACT BOTTOM ACTION PANEL FROM FILE 1 -->
+  <section class="bottom-actions-wrap">
+    <div class="action-panel">
+      <button type="button" class="btn-main btn-score" onclick="showScoreAndCorrect(true)">
+        <span>📊</span> عَرْضُ النَّتِيجَةِ (Show Score)
+      </button>
+      <button type="button" class="btn-main btn-pdf" id="sendPdfBtn" onclick="sendWorkAsPdf()">
+        <span>📤</span> إِرْسَالُ العَمَلِ كَمَلَفِّ PDF (Send as PDF)
+      </button>
+    </div>
+
+    <div id="scoreBanner" class="score-banner"></div>
+
+    <div id="shareBox" class="share-box">
+      <div class="share-title">📤 اخْتَرْ وَسِيلَةَ الإِرْسَالِ:</div>
+      <div class="share-sub">مُتَصَفِّحُكَ لَا يَدْعَمُ مُشَارَكَةَ المَلَفَّاتِ مُبَاشَرَةً. اخْتَرْ أَحَدَ التَّطْبِيقَاتِ لإِرْسَالِ النَّتِيجَةِ:</div>
+      <div class="social-grid">
+        <a class="social-btn bg-wa" id="waShareLink" href="#" target="_blank" rel="noopener">
+          💬 وَاتْسَاب (WhatsApp)
+        </a>
+        <a class="social-btn bg-tg" id="tgShareLink" href="#" target="_blank" rel="noopener">
+          ✈️ تِيلِيجْرَام (Telegram)
+        </a>
+        <a class="social-btn bg-mail" id="mailShareLink" href="#">
+          ✉️ البَرِيدُ الإِلِكْتُرُونِيُّ
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+/* ==========================================================================
+   5 CREATIVE A1 HOMEWORK EXERCISES (30 ITEMS, ALL 13 PRONOUNS + VOCAB)
+   ========================================================================== */
+const exercises = [
+  {
+    id: 1,
+    title: "رُوتِينُ يُوسُفَ الصَّبَاحِيُّ",
+    pill: "مُفْرَدَاتُ الدَّرْسِ",
+    pillClass: "pill-pos",
+    instructionAr: "اِخْتَرِ الكَلِمَةَ المُنَاسِبَةَ مِنَ القَائِمَةِ لِإِكْمَالِ رُوتِينِ يُوسُفَ الصَّبَاحِيِّ:",
+    instructionEn: "Choose the correct word from the word bank to complete Yusuf's morning routine.",
+    bank: ["اِسْتَيْقَظَ", "نَهَضَ", "غَسَلَ", "نَظَّفَ", "لَبِسَ", "الفُطُورِ"],
+    items: [
+      { icon: "⏰", before: "فِي الصَّبَاحِ،", hint: "", after: "يُوسُفُ مُتَأَخِّرًا قَلِيلًا.", answer: ["اِسْتَيْقَظَ", "استيقظ"], displayAns: "اِسْتَيْقَظَ", resolved: 'فِي الصَّبَاحِ، <span class="hl-pos">اِسْتَيْقَظَ</span> يُوسُفُ مُتَأَخِّرًا قَلِيلًا.' },
+      { icon: "🛏️", before: "ثُمَّ", hint: "", after: "مِنَ السَّرِيرِ بِسُرْعَةٍ.", answer: ["نَهَضَ", "نهض"], displayAns: "نَهَضَ", resolved: 'ثُمَّ <span class="hl-pos">نَهَضَ</span> مِنَ السَّرِيرِ بِسُرْعَةٍ.' },
+      { icon: "🧼", before: "هُوَ", hint: "", after: "وَجْهَهُ بِالمَاءِ البَارِدِ.", answer: ["غَسَلَ", "غسل"], displayAns: "غَسَلَ", resolved: 'هُوَ <span class="hl-pos">غَسَلَ</span> وَجْهَهُ بِالمَاءِ البَارِدِ.' },
+      { icon: "🪥", before: "وَبَعْدَ ذَلِكَ،", hint: "", after: "أَسْنَانَهُ جَيِّدًا.", answer: ["نَظَّفَ", "نظف"], displayAns: "نَظَّفَ", resolved: 'وَبَعْدَ ذَلِكَ، <span class="hl-pos">نَظَّفَ</span> أَسْنَانَهُ جَيِّدًا.' },
+      { icon: "👕", before: "يُوسُفُ", hint: "", after: "قَمِيصَهُ الأَزْرَقَ وَحِذَاءَهُ.", answer: ["لَبِسَ", "لبس"], displayAns: "لَبِسَ", resolved: 'يُوسُفُ <span class="hl-pos">لَبِسَ</span> قَمِيصَهُ الأَزْرَقَ وَحِذَاءَهُ.' },
+      { icon: "🍳", before: "جَلَسَتِ العَائِلَةُ حَوْلَ طَاوِلَةِ", hint: "", after: "الغَنِيَّةِ.", answer: ["الفُطُورِ", "الفطور", "فطور", "فُطُورٍ"], displayAns: "الفُطُورِ", resolved: 'جَلَسَتِ العَائِلَةُ حَوْلَ طَاوِلَةِ <span class="hl-pos">الفُطُورِ</span> الغَنِيَّةِ.' }
+    ]
+  },
+  {
+    id: 2,
+    title: "مَنْ فَعَلَ ذَلِكَ؟ (ضَمَائِرُ المُتَكَلِّمِ وَالمُخَاطَبِ)",
+    pill: "الضَّمَائِرُ",
+    pillClass: "pill-pro",
+    instructionAr: "اُنْظُرْ إِلَى نِهَايَةِ الفِعْلِ المَاضِي وَاكْتُبِ الضَّمِيرَ المُنَاسِبَ:",
+    instructionEn: "Look at the past-tense verb ending and write the matching personal pronoun.",
+    bank: ["أَنَا", "نَحْنُ", "أَنْتَ", "أَنْتِ", "أَنْتُمَا", "أَنْتُمْ", "أَنْتُنَّ"],
+    items: [
+      { icon: "🙋🏽‍♂️", before: "", hint: "", after: "أَكَلْتُ الفُطُورَ اللَّذِيذَ.", answer: ["أَنَا", "انا"], displayAns: "أَنَا", resolved: '<span class="hl-pro">أَنَا</span> أَكَلْتُ الفُطُورَ اللَّذِيذَ.' },
+      { icon: "👨🏽‍👩🏽‍👧🏽‍👦🏽", before: "", hint: "", after: "أَكَلْنَا مَعًا فِي المَطْبَخِ.", answer: ["نَحْنُ", "نحن"], displayAns: "نَحْنُ", resolved: '<span class="hl-pro">نَحْنُ</span> أَكَلْنَا مَعًا فِي المَطْبَخِ.' },
+      { icon: "🫵🏽👨🏽", before: "هَلْ", hint: "", after: "أَكَلْتَ البَيْضَ يَا عُمَرُ؟", answer: ["أَنْتَ", "انت"], displayAns: "أَنْتَ", resolved: 'هَلْ <span class="hl-pro">أَنْتَ</span> أَكَلْتَ البَيْضَ يَا عُمَرُ؟' },
+      { icon: "🫵🏽👩🏽", before: "هَلْ", hint: "", after: "أَكَلْتِ التُّفَّاحَ يَا لَيْلَى؟", answer: ["أَنْتِ", "انت"], displayAns: "أَنْتِ", resolved: 'هَلْ <span class="hl-pro">أَنْتِ</span> أَكَلْتِ التُّفَّاحَ يَا لَيْلَى؟' },
+      { icon: "👨🏽👩🏽", before: "يَا أَبِي وَيَا أُمِّي، هَلْ", hint: "", after: "أَكَلْتُمَا العَسَلَ؟", answer: ["أَنْتُمَا", "انتما"], displayAns: "أَنْتُمَا", resolved: 'يَا أَبِي وَيَا أُمِّي، هَلْ <span class="hl-pro">أَنْتُمَا</span> أَكَلْتُمَا العَسَلَ؟' },
+      { icon: "👨🏽‍👨🏽‍👦🏽", before: "يَا أَوْلَادُ، هَلْ", hint: "", after: "أَكَلْتُمْ الجُبْنَ؟", answer: ["أَنْتُمْ", "انتم"], displayAns: "أَنْتُمْ", resolved: 'يَا أَوْلَادُ، هَلْ <span class="hl-pro">أَنْتُمْ</span> أَكَلْتُمْ الجُبْنَ؟' }
+    ]
+  },
+  {
+    id: 3,
+    title: "تَصْرِيفُ الفِعْلِ المَاضِي (أَكَلَ)",
+    pill: "التَّصْرِيفُ",
+    pillClass: "pill-pos",
+    instructionAr: "صَرِّفِ الفِعْلَ المَاضِيَ (أَكَلَ) مَعَ الضَّمِيرِ المُنَاسِبِ فِي كُلِّ جُمْلَةٍ:",
+    instructionEn: "Conjugate the past-tense verb (أَكَلَ) to match each pronoun.",
+    bank: ["أَكَلْتُنَّ", "أَكَلَ", "أَكَلَتْ", "أَكَلَا", "أَكَلَتَا", "أَكَلُوا", "أَكَلْنَ"],
+    items: [
+      { icon: "👩🏽‍👩🏽‍👧🏽", before: "يَا بَنَاتُ، هَلْ أَنْتُنَّ", hint: "(أَكَلَ)", after: "الفُطُورَ؟", answer: ["أَكَلْتُنَّ", "اكلتن"], displayAns: "أَكَلْتُنَّ", resolved: 'يَا بَنَاتُ، هَلْ أَنْتُنَّ <span class="hl-pos">أَكَلْتُنَّ</span> الفُطُورَ؟' },
+      { icon: "👨🏽", before: "يُوسُفُ جَائِعٌ، هُوَ", hint: "(أَكَلَ)", after: "الفُطُورَ اللَّذِيذَ.", answer: ["أَكَلَ", "اكل"], displayAns: "أَكَلَ", resolved: 'يُوسُفُ جَائِعٌ، هُوَ <span class="hl-pos">أَكَلَ</span> الفُطُورَ اللَّذِيذَ.' },
+      { icon: "👩🏽", before: "وَالِدَتُهُ هِيَ", hint: "(أَكَلَ)", after: "الخُبْزَ مَعَ العَسَلِ.", answer: ["أَكَلَتْ", "اكلت"], displayAns: "أَكَلَتْ", resolved: 'وَالِدَتُهُ هِيَ <span class="hl-pos">أَكَلَتْ</span> الخُبْزَ مَعَ العَسَلِ.' },
+      { icon: "👦🏽👦🏽", before: "عُمَرُ وَزَيْدٌ، هُمَا", hint: "(أَكَلَ)", after: "البَيْضَ وَالجُبْنَ.", answer: ["أَكَلَا", "اكلا"], displayAns: "أَكَلَا", resolved: 'عُمَرُ وَزَيْدٌ، هُمَا <span class="hl-pos">أَكَلَا</span> البَيْضَ وَالجُبْنَ.' },
+      { icon: "👧🏽👧🏽", before: "لَيْلَى وَمَرْيَمُ، هُمَا", hint: "(أَكَلَ)", after: "التُّفَّاحَ الأَحْمَرَ.", answer: ["أَكَلَتَا", "اكلتا"], displayAns: "أَكَلَتَا", resolved: 'لَيْلَى وَمَرْيَمُ، هُمَا <span class="hl-pos">أَكَلَتَا</span> التُّفَّاحَ الأَحْمَرَ.' },
+      { icon: "👨🏽‍👨🏽‍👦🏽", before: "الرِّجَالُ هُمْ", hint: "(أَكَلَ)", after: "الأَرُزَّ وَاللَّحْمَ.", answer: ["أَكَلُوا", "اكلوا"], displayAns: "أَكَلُوا", resolved: 'الرِّجَالُ هُمْ <span class="hl-pos">أَكَلُوا</span> الأَرُزَّ وَاللَّحْمَ.' }
+    ]
+  },
+  {
+    id: 4,
+    title: "الزَّمَانُ وَالصِّفَاتُ وَالأَسْمَاءُ",
+    pill: "الأَسْمَاءُ وَالصِّفَاتُ",
+    pillClass: "pill-adj",
+    instructionAr: "أَكْمِلِ الجُمَلَ بِالكَلِمَةِ الصَّحِيحَةِ مِنَ القَائِمَةِ:",
+    instructionEn: "Complete each sentence using the correct word from the word bank.",
+    bank: ["أَمْسِ", "الصَّبَاحُ", "جَائِعٌ", "عَطْشَانُ", "جَاهِزًا", "اِسْتِرَاحَةٍ"],
+    items: [
+      { icon: "📅", before: "", hint: "", after: "، كَانَ يَوْمًا طَوِيلًا وَمُمْتِعًا.", answer: ["أَمْسِ", "امس"], displayAns: "أَمْسِ", resolved: '<span class="hl-pos">أَمْسِ</span>، كَانَ يَوْمًا طَوِيلًا وَمُمْتِعًا.' },
+      { icon: "🌅", before: "هَذَا", hint: "", after: "جَمِيلٌ وَمُشْرِقٌ.", answer: ["الصَّبَاحُ", "الصباح", "صَبَاحٌ", "صباح"], displayAns: "الصَّبَاحُ", resolved: 'هَذَا <span class="hl-pos">الصَّبَاحُ</span> جَمِيلٌ وَمُشْرِقٌ.' },
+      { icon: "🍽️", before: "شَعَرَ يُوسُفُ أَنَّهُ", hint: "", after: "بَعْدَ النَّوْمِ.", answer: ["جَائِعٌ", "جائع"], displayAns: "جَائِعٌ", resolved: 'شَعَرَ يُوسُفُ أَنَّهُ <span class="hl-pos">جَائِعٌ</span> بَعْدَ النَّوْمِ.' },
+      { icon: "💧", before: "وَكَانَ", hint: "", after: "جِدًّا، فَشَرِبَ الشَّايَ.", answer: ["عَطْشَانُ", "عطشان", "عَطْشَانَ", "عطشانا"], displayAns: "عَطْشَانُ", resolved: 'وَكَانَ <span class="hl-pos">عَطْشَانُ</span> جِدًّا، فَشَرِبَ الشَّايَ.' },
+      { icon: "🎒", before: "لَبِسَ قَمِيصَهُ وَأَصْبَحَ", hint: "", after: "لِلْخُرُوجِ.", answer: ["جَاهِزًا", "جاهزا", "جَاهِزٌ", "جاهز"], displayAns: "جَاهِزًا", resolved: 'لَبِسَ قَمِيصَهُ وَأَصْبَحَ <span class="hl-pos">جَاهِزًا</span> لِلْخُرُوجِ.' },
+      { icon: "☕", before: "فِي الظُّهْرِ، حَانَ وَقْتُ", hint: "", after: "هَادِئَةٍ.", answer: ["اِسْتِرَاحَةٍ", "استراحة", "الِاسْتِرَاحَةِ", "الاستراحة"], displayAns: "اِسْتِرَاحَةٍ", resolved: 'فِي الظُّهْرِ، حَانَ وَقْتُ <span class="hl-pos">اِسْتِرَاحَةٍ</span> هَادِئَةٍ.' }
+    ]
+  },
+  {
+    id: 5,
+    title: "الذَّهَابُ إِلَى العَمَلِ (مُرَاجَعَةٌ شَامِلَةٌ)",
+    pill: "مُرَاجَعَةُ الدَّرْسِ",
+    pillClass: "pill-pos",
+    instructionAr: "اِخْتَرِ الفِعْلَ المُنَاسِبَ مِنَ القَائِمَةِ لِإِكْمَالِ كُلِّ جُمْلَةٍ:",
+    instructionEn: "Choose the correct verb from the word bank to complete each sentence.",
+    bank: ["شَرِبَ", "نَظَرَ", "أَخَذَ", "أَسْرَعَ", "وَصَلَ", "أَكَلْنَ"],
+    items: [
+      { icon: "🍵", before: "يُوسُفُ", hint: "", after: "كُوبًا كَبِيرًا مِنَ الشَّايِ الدَّافِئِ.", answer: ["شَرِبَ", "شرب"], displayAns: "شَرِبَ", resolved: 'يُوسُفُ <span class="hl-pos">شَرِبَ</span> كُوبًا كَبِيرًا مِنَ الشَّايِ الدَّافِئِ.' },
+      { icon: "👩🏽‍👩🏽‍👧🏽", before: "النِّسَاءُ هُنَّ", hint: "", after: "السَّلَطَةَ الطَّازَجَةَ وَالفَوَاكِهَ.", answer: ["أَكَلْنَ", "اكلن"], displayAns: "أَكَلْنَ", resolved: 'النِّسَاءُ هُنَّ <span class="hl-pos">أَكَلْنَ</span> السَّلَطَةَ الطَّازَجَةَ وَالفَوَاكِهَ.' },
+      { icon: "⌚", before: "فَجْأَةً،", hint: "", after: "يُوسُفُ إِلَى سَاعَةِ يَدٍ فِضِّيَّةٍ.", answer: ["نَظَرَ", "نظر"], displayAns: "نَظَرَ", resolved: 'فَجْأَةً، <span class="hl-pos">نَظَرَ</span> يُوسُفُ إِلَى سَاعَةِ يَدٍ فِضِّيَّةٍ.' },
+      { icon: "💼", before: "ثُمَّ", hint: "", after: "حَقِيبَتَهُ الجِلْدِيَّةَ وَمَفَاتِيحَ السَّيَّارَةِ.", answer: ["أَخَذَ", "اخذ"], displayAns: "أَخَذَ", resolved: 'ثُمَّ <span class="hl-pos">أَخَذَ</span> حَقِيبَتَهُ الجِلْدِيَّةَ وَمَفَاتِيحَ السَّيَّارَةِ.' },
+      { icon: "🏃🏽‍♂️", before: "وَبَعْدَ ذَلِكَ", hint: "", after: "نَحْوَ البَابِ مُوَدِّعًا أُسْرَتَهُ.", answer: ["أَسْرَعَ", "اسرع"], displayAns: "أَسْرَعَ", resolved: 'وَبَعْدَ ذَلِكَ <span class="hl-pos">أَسْرَعَ</span> نَحْوَ البَابِ مُوَدِّعًا أُسْرَتَهُ.' },
+      { icon: "🏢", before: "وَأَخِيرًا،", hint: "", after: "يُوسُفُ إِلَى مَكْتَبِهِ فِي العَمَلِ.", answer: ["وَصَلَ", "وصل"], displayAns: "وَصَلَ", resolved: 'وَأَخِيرًا، <span class="hl-pos">وَصَلَ</span> يُوسُفُ إِلَى مَكْتَبِهِ فِي العَمَلِ.' }
+    ]
+  }
+];
+
+/* ==========================================================================
+   STATE & RENDERING
+   ========================================================================== */
+const solvedItems = new Set();
+let isFinalGraded = false;
+let lastScoreSummary = "";
+let gradedItems = [];
+
+function refreshScore() {
+  document.getElementById('score-count').textContent = solvedItems.size;
+}
+
+function renderAllExercises() {
+  const stack = document.getElementById('exercises-stack');
+  stack.innerHTML = exercises.map(ex => {
+    const shuffledBank = ex.bank ? [...ex.bank].sort(() => Math.random() - 0.5) : null;
+    const bankHtml = shuffledBank
+      ? `<div class="word-bank">${shuffledBank.map(w => `<span class="bank-chip">${w}</span>`).join('')}</div>`
+      : '';
+
+    const rowsHtml = ex.items.map((item, idx) => {
+      const uid = `ex-${ex.id}-row-${idx}`;
+      const hintHtml = item.hint ? `<span class="verb-hint">${item.hint}</span>` : '';
+      return `
+        <div class="example-row" id="${uid}">
+          <div class="sentence-line" id="line-${uid}">
+            <span class="ex-icon">${item.icon}</span>
+            <span>
+              ${item.before}
+              <input type="text" class="write-input" id="in-${uid}" placeholder="اُكْتُبْ هُنَا..." onkeydown="if(event.key==='Enter') verifySingle('${uid}', ${ex.id}, ${idx})">
+              ${hintHtml}
+              ${item.after}
+            </span>
+          </div>
+          <div class="action-group">
+            <span class="status-msg" id="msg-${uid}"></span>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    return `
+      <article class="exercise-card">
+        <div class="ex-header">
+          <div class="ex-title-wrap">
+            <span class="ex-badge">التَّمْرِينُ ${ex.id}</span>
+            <h3 class="ex-title">${ex.title}</h3>
+          </div>
+          <span class="form-pill ${ex.pillClass}">${ex.pill}</span>
+        </div>
+        <p class="ex-instruction-ar">${ex.instructionAr}</p>
+        <p class="ex-instruction-en">${ex.instructionEn}</p>
+        ${bankHtml}
+        <div class="examples-column">${rowsHtml}</div>
+      </article>
+    `;
+  }).join('');
+}
+
+function normalizeArabic(s) {
+  return s
+    .trim()
+    .replace(/[ً-ٰٟ]/g, '')
+    .replace(/[أإآ]/g, 'ا')
+    .replace(/\s+/g, ' ');
+}
+
+function escapeHtml(text) {
+  const div = document.createElement('div');
+  div.textContent = text;
+  return div.innerHTML;
+}
+
+function verifySingle(uid, exId, idx) {
+  if (isFinalGraded) return;
+  const ex = exercises.find(e => e.id === exId);
+  const item = ex.items[idx];
+  const row = document.getElementById(uid);
+  const input = document.getElementById(`in-${uid}`);
+  const msg = document.getElementById(`msg-${uid}`);
+  if (!input) return;
+
+  const userVal = normalizeArabic(input.value);
+  const isRight = item.answer.some(ans => normalizeArabic(ans) === userVal);
+
+  if (isRight) {
+    row.classList.remove('incorrect');
+    row.classList.add('correct');
+    msg.textContent = '✓ صَحِيحٌ';
+    msg.className = 'status-msg ok';
+    document.getElementById(`line-${uid}`).innerHTML = `
+      <span class="ex-icon">${item.icon}</span>
+      <span>${item.resolved}</span>
+    `;
+    solvedItems.add(uid);
+    refreshScore();
+  } else {
+    row.classList.remove('correct');
+    row.classList.add('incorrect');
+    msg.textContent = '✕ حَاوِلْ مَرَّةً أُخْرَى';
+    msg.className = 'status-msg err';
+  }
+}
+
+/* ==========================================================================
+   SHOW SCORE & INLINE CORRECTIONS (MATCHING FILE 1 WORKFLOW)
+   ========================================================================== */
+function showScoreAndCorrect(shouldScroll) {
+  isFinalGraded = true;
+  gradedItems = [];
+  const total = 30;
+
+  exercises.forEach(ex => {
+    gradedItems.push({ type: "header", text: `التَّمْرِينُ ${ex.id}: ${ex.title}` });
+
+    ex.items.forEach((item, idx) => {
+      const uid = `ex-${ex.id}-row-${idx}`;
+      const row = document.getElementById(uid);
+      const input = document.getElementById(`in-${uid}`);
+      const msg = document.getElementById(`msg-${uid}`);
+      const cleanPrompt = `${item.before} [ ___ ] ${item.after}`.replace(/\s+/g, ' ').trim();
+      const cleanResolved = item.resolved.replace(/<[^>]+>/g, '');
+
+      if (solvedItems.has(uid)) {
+        gradedItems.push({
+          type: "item",
+          prompt: cleanPrompt,
+          isCorrect: true,
+          userAnswer: cleanResolved,
+          correctAnswer: cleanResolved
+        });
+        return;
+      }
+
+      const rawUser = input ? input.value.trim() : '';
+      const userVal = normalizeArabic(rawUser);
+      const isRight = item.answer.some(ans => normalizeArabic(ans) === userVal);
+
+      if (isRight) {
+        row.classList.remove('incorrect');
+        row.classList.add('correct');
+        msg.textContent = '✓ صَحِيحٌ';
+        msg.className = 'status-msg ok';
+        document.getElementById(`line-${uid}`).innerHTML = `
+          <span class="ex-icon">${item.icon}</span>
+          <span>${item.resolved}</span>
+        `;
+        solvedItems.add(uid);
+        gradedItems.push({
+          type: "item",
+          prompt: cleanPrompt,
+          isCorrect: true,
+          userAnswer: cleanResolved,
+          correctAnswer: cleanResolved
+        });
+      } else {
+        row.classList.remove('correct');
+        row.classList.add('incorrect');
+        msg.textContent = '✕ خَطَأٌ';
+        msg.className = 'status-msg err';
+        const shownWrong = rawUser ? rawUser : 'لَمْ تَكْتُبْ إِجَابَةً';
+        document.getElementById(`line-${uid}`).innerHTML = `
+          <span class="ex-icon">${item.icon}</span>
+          <span>
+            ${item.before}
+            <span class="wrong-crossed">${escapeHtml(shownWrong)}</span>
+            <span class="right-correction">${escapeHtml(item.displayAns)}</span>
+            ${item.after}
+          </span>
+        `;
+        gradedItems.push({
+          type: "item",
+          prompt: cleanPrompt,
+          isCorrect: false,
+          userAnswer: shownWrong,
+          correctAnswer: `${item.displayAns} (${cleanResolved})`
+        });
+      }
+    });
+  });
+
+  refreshScore();
+  const score = solvedItems.size;
+  lastScoreSummary = `النَّتِيجَةُ: ${score} / ${total}`;
+
+  const banner = document.getElementById("scoreBanner");
+  banner.style.display = "block";
+  banner.innerHTML = "🏆 " + lastScoreSummary;
+
+  if (shouldScroll) {
+    banner.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  return { score: score, total: total };
+}
+
+/* ==========================================================================
+   MULTI-PAGE ARABIC CANVAS PDF GENERATOR & SHARE HANDLER (FROM FILE 1)
+   ========================================================================== */
+function wrapArabicText(ctx, text, maxWidth) {
+  const words = text.split(" ");
+  const lines = [];
+  let currentLine = "";
+
+  for (let i = 0; i < words.length; i++) {
+    const testLine = currentLine ? (currentLine + " " + words[i]) : words[i];
+    if (ctx.measureText(testLine).width > maxWidth && currentLine) {
+      lines.push(currentLine);
+      currentLine = words[i];
+    } else {
+      currentLine = testLine;
+    }
+  }
+  if (currentLine) lines.push(currentLine);
+  return lines;
+}
+
+function renderWorksheetPagesToJpegs(scoreData) {
+  const pageW = 1240;
+  const pageH = 1754;
+  const margin = 72;
+  const contentW = pageW - margin * 2;
+  const pages = [];
+
+  function createPageCanvas() {
+    const canvas = document.createElement("canvas");
+    canvas.width = pageW;
+    canvas.height = pageH;
+    const ctx = canvas.getContext("2d");
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, pageW, pageH);
+    ctx.direction = "rtl";
+    ctx.textAlign = "right";
+    ctx.textBaseline = "top";
+    return { canvas: canvas, ctx: ctx };
+  }
+
+  let current = createPageCanvas();
+  let y = margin;
+
+  // Top Title & Score Box
+  current.ctx.fillStyle = "#1e3a8a";
+  current.ctx.font = "bold 40px Tahoma, Arial, sans-serif";
+  current.ctx.textAlign = "center";
+  current.ctx.fillText("يَوْمٌ مَشْغُولٌ فِي حَيَاةِ يُوسُفَ (A1)", pageW / 2, y);
+  y += 60;
+
+  current.ctx.fillStyle = "#eff6ff";
+  current.ctx.fillRect(margin, y, contentW, 68);
+  current.ctx.strokeStyle = "#1e3a8a";
+  current.ctx.lineWidth = 3;
+  current.ctx.strokeRect(margin, y, contentW, 68);
+
+  current.ctx.fillStyle = "#1e3a8a";
+  current.ctx.font = "bold 32px Tahoma, Arial, sans-serif";
+  current.ctx.fillText("النَّتِيجَةُ النِّهَائِيَّةُ: " + scoreData.score + " / " + scoreData.total, pageW / 2, y + 16);
+  y += 96;
+
+  current.ctx.textAlign = "right";
+
+  for (let i = 0; i < gradedItems.length; i++) {
+    const entry = gradedItems[i];
+
+    if (entry.type === "header") {
+      if (y + 90 > pageH - margin) {
+        pages.push(current.canvas);
+        current = createPageCanvas();
+        y = margin;
+      }
+      y += 12;
+      current.ctx.fillStyle = "#0d9488";
+      current.ctx.fillRect(margin, y, contentW, 54);
+      current.ctx.fillStyle = "#ffffff";
+      current.ctx.font = "bold 27px Tahoma, Arial, sans-serif";
+      current.ctx.fillText(entry.text, pageW - margin - 18, y + 12);
+      y += 72;
+    } else {
+      current.ctx.font = "bold 24px Tahoma, Arial, sans-serif";
+      const promptLines = wrapArabicText(current.ctx, entry.prompt, contentW - 40);
+      const blockH = (promptLines.length * 36) + (entry.isCorrect ? 52 : 94) + 22;
+
+      if (y + blockH > pageH - margin) {
+        pages.push(current.canvas);
+        current = createPageCanvas();
+        y = margin;
+      }
+
+      // Item Card Background & Border
+      current.ctx.fillStyle = entry.isCorrect ? "#f0fdf4" : "#fef2f2";
+      current.ctx.fillRect(margin, y, contentW, blockH - 12);
+      current.ctx.strokeStyle = entry.isCorrect ? "#16a34a" : "#dc2626";
+      current.ctx.lineWidth = 2.5;
+      current.ctx.strokeRect(margin, y, contentW, blockH - 12);
+
+      let innerY = y + 14;
+      current.ctx.fillStyle = "#1e293b";
+      current.ctx.font = "bold 24px Tahoma, Arial, sans-serif";
+      for (let p = 0; p < promptLines.length; p++) {
+        current.ctx.fillText(promptLines[p], pageW - margin - 20, innerY);
+        innerY += 36;
+      }
+
+      if (entry.isCorrect) {
+        current.ctx.fillStyle = "#16a34a";
+        current.ctx.font = "bold 23px Tahoma, Arial, sans-serif";
+        current.ctx.fillText("✔ إِجَابَةٌ صَحِيحَةٌ: " + entry.userAnswer, pageW - margin - 20, innerY + 4);
+      } else {
+        // Wrong Answer in Red with Strikethrough
+        const wrongStr = "✖ إِجَابَتُكَ: " + entry.userAnswer;
+        current.ctx.fillStyle = "#dc2626";
+        current.ctx.font = "bold 23px Tahoma, Arial, sans-serif";
+        const rx = pageW - margin - 20;
+        const ry = innerY + 4;
+        current.ctx.fillText(wrongStr, rx, ry);
+
+        const textW = current.ctx.measureText(wrongStr).width;
+        current.ctx.strokeStyle = "#dc2626";
+        current.ctx.lineWidth = 3;
+        current.ctx.beginPath();
+        current.ctx.moveTo(rx - textW, ry + 14);
+        current.ctx.lineTo(rx, ry + 14);
+        current.ctx.stroke();
+
+        innerY += 40;
+        // Correct Answer in Green
+        current.ctx.fillStyle = "#16a34a";
+        current.ctx.fillText("✔ الصَّحِيحُ: " + entry.correctAnswer, pageW - margin - 20, innerY + 4);
+      }
+
+      y += blockH;
+    }
+  }
+
+  pages.push(current.canvas);
+  return pages.map(function(c) {
+    return c.toDataURL("image/jpeg", 0.9);
+  });
+}
+
+function buildMultiPageImagePdfBlob(jpegDataUrls) {
+  function dataUrlToBytes(dataUrl) {
+    const base64 = dataUrl.split(",")[1];
+    const bin = atob(base64);
+    const arr = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) {
+      arr[i] = bin.charCodeAt(i);
+    }
+    return arr;
+  }
+
+  const chunks = [];
+  const offsets = [0];
+  let byteLen = 0;
+
+  function pushStr(str) {
+    const enc = new TextEncoder().encode(str);
+    chunks.push(enc);
+    byteLen += enc.length;
+  }
+
+  function pushBytes(u8) {
+    chunks.push(u8);
+    byteLen += u8.length;
+  }
+
+  function markObj() {
+    offsets.push(byteLen);
+  }
+
+  pushStr("%PDF-1.4\n");
+
+  const numPages = jpegDataUrls.length;
+  const pageRefs = [];
+  for (let i = 0; i < numPages; i++) {
+    pageRefs.push((3 + i * 3) + " 0 R");
+  }
+
+  markObj(); // 1
+  pushStr("1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n");
+
+  markObj(); // 2
+  pushStr("2 0 obj\n<< /Type /Pages /Kids [" + pageRefs.join(" ") + "] /Count " + numPages + " >>\nendobj\n");
+
+  for (let i = 0; i < numPages; i++) {
+    const pageObj = 3 + i * 3;
+    const contentObj = 4 + i * 3;
+    const imgObj = 5 + i * 3;
+    const imgBytes = dataUrlToBytes(jpegDataUrls[i]);
+    const streamCmd = "q\n595.28 0 0 841.89 0 0 cm\n/Im0 Do\nQ\n";
+
+    markObj(); // pageObj
+    pushStr(
+      pageObj + " 0 obj\n" +
+      "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] " +
+      "/Resources << /XObject << /Im0 " + imgObj + " 0 R >> >> " +
+      "/Contents " + contentObj + " 0 R >>\nendobj\n"
+    );
+
+    markObj(); // contentObj
+    pushStr(
+      contentObj + " 0 obj\n<< /Length " + streamCmd.length + " >>\nstream\n" +
+      streamCmd +
+      "\nendstream\nendobj\n"
+    );
+
+    markObj(); // imgObj
+    pushStr(
+      imgObj + " 0 obj\n" +
+      "<< /Type /XObject /Subtype /Image /Width 1240 /Height 1754 " +
+      "/ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode " +
+      "/Length " + imgBytes.length + " >>\nstream\n"
+    );
+    pushBytes(imgBytes);
+    pushStr("\nendstream\nendobj\n");
+  }
+
+  const xrefPos = byteLen;
+  pushStr("xref\n0 " + offsets.length + "\n");
+  pushStr("0000000000 65535 f \n");
+  for (let i = 1; i < offsets.length; i++) {
+    pushStr(String(offsets[i]).padStart(10, "0") + " 00000 n \n");
+  }
+  pushStr("trailer\n<< /Size " + offsets.length + " /Root 1 0 R >>\nstartxref\n" + xrefPos + "\n%%EOF");
+
+  return new Blob(chunks, { type: "application/pdf" });
+}
+
+async function sendWorkAsPdf() {
+  const btn = document.getElementById("sendPdfBtn");
+  btn.disabled = true;
+
+  try {
+    const scoreData = showScoreAndCorrect(false);
+    const pageImages = renderWorksheetPagesToJpegs(scoreData);
+    const pdfBlob = buildMultiPageImagePdfBlob(pageImages);
+    const pdfFile = new File([pdfBlob], "Arabic_Worksheet_Yusuf_A1.pdf", { type: "application/pdf" });
+
+    if (navigator.canShare && navigator.canShare({ files: [pdfFile] })) {
+      await navigator.share({
+        title: "يَوْمٌ مَشْغُولٌ فِي حَيَاةِ يُوسُفَ (A1)",
+        text: "يَوْمٌ مَشْغُولٌ فِي حَيَاةِ يُوسُفَ — " + lastScoreSummary,
+        files: [pdfFile]
+      });
+    } else {
+      // Fallback for desktop browsers that do not support direct file sharing
+      const shareText = encodeURIComponent(
+        "السَّلَامُ عَلَيْكُمْ، أَنْهَيْتُ تَمَارِينَ (يَوْمٌ مَشْغُولٌ فِي حَيَاةِ يُوسُفَ).\n" + lastScoreSummary
+      );
+      document.getElementById("waShareLink").href = "https://api.whatsapp.com/send?text=" + shareText;
+      document.getElementById("tgShareLink").href = "https://t.me/share/url?url=" + encodeURIComponent(window.location.href) + "&text=" + shareText;
+      document.getElementById("mailShareLink").href = "mailto:?subject=" + encodeURIComponent("يَوْمٌ مَشْغُولٌ فِي حَيَاةِ يُوسُفَ (A1)") + "&body=" + shareText;
+
+      const shareBox = document.getElementById("shareBox");
+      shareBox.style.display = "block";
+      shareBox.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  } catch (err) {
+    if (err && err.name !== "AbortError") {
+      console.error(err);
+    }
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+function resetAll() {
+  isFinalGraded = false;
+  solvedItems.clear();
+  gradedItems = [];
+  refreshScore();
+  document.getElementById("scoreBanner").style.display = "none";
+  document.getElementById("shareBox").style.display = "none";
+  renderAllExercises();
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  renderAllExercises();
+});
+</script>
+</body>
+</html>
