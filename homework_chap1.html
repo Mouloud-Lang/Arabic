@@ -1,0 +1,1480 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="robots" content="noindex, nofollow">
+<title>يَوْمٌ مَشْغُولٌ فِي حَيَاةِ يُوسُفَ</title>
+
+<style>
+:root {
+  --bg-gradient: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+  --surface-paper: #fffdf9;
+  --text-main: #334155;
+  --text-dark: #0f172a;
+  --accent: #047857;
+  --accent-light: rgba(4, 120, 87, 0.08);
+  --border-paper: #dcd1be;
+  --card-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.12), 0 1px 3px rgba(0, 0, 0, 0.02);
+
+  --pos-bg: #dcfce7;
+  --pos-text: #166534;
+  --pro-bg: #e0e7ff;
+  --pro-text: #3730a3;
+  --adj-bg: #fef3c7;
+  --adj-text: #92400e;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Cairo', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  line-height: 1.7;
+  min-height: 100vh;
+  padding: 2rem 1rem 4.5rem 1rem;
+  direction: rtl;
+}
+
+/* Author Signature Badge */
+.author-signature {
+  max-width: 960px;
+  margin: 0 auto 1.25rem auto;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.author-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #3b2d71;
+  color: #facc15;
+  border: 2px solid #b5a676;
+  border-radius: 999px;
+  padding: 7px 20px;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(59, 45, 113, 0.2);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  direction: ltr;
+}
+
+.author-badge:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(59, 45, 113, 0.3);
+}
+
+header {
+  max-width: 960px;
+  margin: 0 auto 2rem auto;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: var(--text-dark);
+  margin-bottom: 0.4rem;
+}
+
+header .ar-sub {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #475569;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* Single Reading Paper Card */
+.article-box {
+  background: var(--surface-paper);
+  border: 1px solid var(--border-paper);
+  border-radius: 24px;
+  padding: 2.25rem 2rem;
+  box-shadow: var(--card-shadow);
+  margin-bottom: 2rem;
+}
+
+.article-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #ede4d3;
+}
+
+.article-box h2 {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #064e3b;
+}
+
+.audio-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  direction: ltr;
+}
+
+.speed-toggle {
+  display: inline-flex;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 3px;
+}
+
+.speed-btn {
+  border: none;
+  background: transparent;
+  color: #475569;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.speed-btn.active {
+  background: #064e3b;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(6, 78, 59, 0.25);
+}
+
+.listen-full-btn {
+  background: #047857;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 0.55rem 1.2rem;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  box-shadow: 0 4px 10px rgba(4, 120, 87, 0.25);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.listen-full-btn:hover {
+  background: #065f46;
+  transform: translateY(-1px);
+}
+
+.listen-full-btn.playing {
+  background: #b91c1c;
+}
+.legend-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+  direction: rtl;
+}
+
+.legend-badge {
+  padding: 0.25rem 0.85rem;
+  border-radius: 8px;
+}
+
+.story-text {
+  font-size: 1.4rem;
+  line-height: 2.6;
+  color: var(--text-main);
+  text-align: right;
+  direction: rtl;
+}
+
+.story-text p {
+  margin-bottom: 1.15rem;
+}
+
+.story-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* Highlights inside Reading Text */
+.ps-verb .clickable-word {
+  background-color: var(--pos-bg);
+  border-color: #86efac;
+  border-bottom-color: #22c55e;
+  color: var(--pos-text);
+  font-weight: 800;
+}
+
+.ps-adj .clickable-word {
+  background-color: var(--adj-bg);
+  border-color: #fcd34d;
+  border-bottom-color: #f59e0b;
+  color: var(--adj-text);
+  font-weight: 800;
+}
+
+/* Base 3D Word Button Styling */
+.clickable-word {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 0px 7px;
+  margin: 0 2px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-bottom: 2.5px solid #cbd5e1;
+  color: #1e293b;
+  font-weight: 700;
+  line-height: 1.65;
+  user-select: none;
+  transition: all 0.1s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.clickable-word:hover {
+  color: var(--accent);
+  background-color: #f8fafc;
+  border-color: #94a3b8;
+  border-bottom: 3.5px solid #64748b;
+  transform: translateY(-1.5px);
+}
+
+.clickable-word:active {
+  transform: translateY(1.5px);
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.clickable-word.active-focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  background-color: var(--accent-light);
+  color: var(--accent);
+  border-color: #a7f3d0;
+  border-bottom: 1px solid #059669;
+  transform: translateY(1.5px);
+}
+
+.emoji-spacer {
+  display: inline-flex;
+  align-items: center;
+  user-select: none;
+  pointer-events: none;
+  font-size: 1.4rem;
+  margin: 0 0.2rem;
+  vertical-align: middle;
+}
+
+/* Sticky Progress Bar */
+.scoreboard {
+  position: sticky;
+  top: 12px;
+  z-index: 50;
+  background: rgba(255, 253, 249, 0.96);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border-paper);
+  border-radius: 14px;
+  padding: 0.85rem 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  direction: rtl;
+}
+
+.score-info {
+  font-weight: 800;
+  font-size: 1.02rem;
+  color: var(--text-dark);
+}
+
+.score-info span {
+  color: var(--accent);
+  font-size: 1.2rem;
+  font-weight: 900;
+}
+
+.reset-btn {
+  background: #f1f5f9;
+  color: var(--text-dark);
+  border: 1px solid #cbd5e1;
+  padding: 0.45rem 1rem;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.reset-btn:hover {
+  background: #e2e8f0;
+}
+
+/* Sequential Exercises */
+.exercises-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.exercise-card {
+  background: var(--surface-paper);
+  border: 1px solid var(--border-paper);
+  border-radius: 20px;
+  padding: 2rem 2.25rem;
+  box-shadow: var(--card-shadow);
+}
+
+.ex-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid #ede4d3;
+  direction: rtl;
+}
+
+.ex-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ex-badge {
+  background: #064e3b;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 800;
+  padding: 0.25rem 0.8rem;
+  border-radius: 8px;
+}
+
+.ex-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text-dark);
+}
+
+.form-pill {
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 0.25rem 0.85rem;
+  border-radius: 999px;
+}
+
+.pill-pos { background: var(--pos-bg); color: var(--pos-text); }
+.pill-pro { background: var(--pro-bg); color: var(--pro-text); }
+.pill-adj { background: var(--adj-bg); color: var(--adj-text); }
+.ex-instruction-ar {
+  direction: rtl;
+  text-align: right;
+  font-size: 1.04rem;
+  color: #1e293b;
+  font-weight: 800;
+  margin-bottom: 0.2rem;
+}
+
+.ex-instruction-en {
+  direction: ltr;
+  text-align: left;
+  font-size: 0.78rem;
+  color: #64748b;
+  font-weight: 500;
+  margin-bottom: 0.9rem;
+}
+
+.word-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+  padding: 0.7rem 0.9rem;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  direction: rtl;
+}
+
+.bank-chip {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+  padding: 2px 10px;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+/* Vertical List of Examples per Exercise */
+.examples-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.example-row {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 0.95rem 1.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  direction: rtl;
+}
+
+.example-row.correct {
+  border-color: #86efac;
+  background-color: #f0fdf4;
+}
+
+.example-row.incorrect {
+  border-color: #fca5a5;
+  background-color: #fef2f2;
+}
+
+.sentence-line {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  flex: 1 1 420px;
+}
+
+.ex-icon {
+  font-size: 1.55rem;
+  flex-shrink: 0;
+}
+
+.write-input {
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0.3rem 0.65rem;
+  font-size: 1.15rem;
+  font-family: inherit;
+  font-weight: 800;
+  color: var(--text-dark);
+  width: 155px;
+  background: #f8fafc;
+  outline: none;
+  direction: rtl;
+  text-align: center;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.write-input:focus {
+  border-color: var(--accent);
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(4, 120, 87, 0.12);
+}
+
+.verb-hint {
+  color: #047857;
+  font-size: 1rem;
+  font-weight: 800;
+  margin: 0 3px;
+}
+
+.action-group {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  direction: rtl;
+}
+
+.status-msg {
+  font-size: 0.88rem;
+  font-weight: 800;
+  min-width: 95px;
+}
+
+.status-msg.ok { color: #15803d; }
+.status-msg.err { color: #b91c1c; }
+
+/* Highlighted resolved text */
+.hl-pos { background: var(--pos-bg); color: var(--pos-text); font-weight: 800; padding: 2px 8px; border-radius: 6px; }
+.hl-pro { background: var(--pro-bg); color: var(--pro-text); font-weight: 800; padding: 2px 8px; border-radius: 6px; }
+
+/* Wrong crossed in red + Correct written next in green */
+.wrong-crossed {
+  color: #dc2626;
+  background: #fee2e2;
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 6px;
+  margin-left: 5px;
+}
+
+.right-correction {
+  color: #15803d;
+  background: #dcfce7;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 6px;
+  border: 1px solid #86efac;
+}
+
+/* Bottom Footer Actions & Score Summary */
+.bottom-actions-wrap {
+  margin-top: 2.5rem;
+  background: var(--surface-paper);
+  border: 1px solid var(--border-paper);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: var(--card-shadow);
+  text-align: center;
+  direction: rtl;
+}
+
+.final-score-banner {
+  display: none;
+  background: #064e3b;
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.final-score-banner.visible {
+  display: block;
+}
+
+.final-score-banner h3 {
+  font-size: 1.45rem;
+  margin-bottom: 0.3rem;
+}
+
+.final-score-banner p {
+  font-size: 0.98rem;
+  color: #d1fae5;
+}
+
+.bottom-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.btn-show-score {
+  background: #047857;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.85rem 1.75rem;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 6px 15px rgba(4, 120, 87, 0.25);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.btn-show-score:hover {
+  background: #065f46;
+  transform: translateY(-2px);
+}
+
+.btn-send-pdf {
+  background: #3b2d71;
+  color: #facc15;
+  border: 2px solid #b5a676;
+  border-radius: 12px;
+  padding: 0.85rem 1.75rem;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 6px 15px rgba(59, 45, 113, 0.25);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.btn-send-pdf:hover {
+  background: #2e2259;
+  transform: translateY(-2px);
+}
+
+/* Messenger Share Modal */
+.share-modal-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  z-index: 200;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  direction: rtl;
+}
+
+.share-modal-backdrop.open {
+  display: flex;
+}
+
+.share-modal {
+  background: #ffffff;
+  border-radius: 20px;
+  max-width: 440px;
+  width: 100%;
+  padding: 1.75rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.share-modal h3 {
+  font-size: 1.35rem;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+.share-modal p {
+  font-size: 0.94rem;
+  color: #475569;
+  margin-bottom: 1.25rem;
+}
+
+.messenger-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.msg-app-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: var(--text-dark);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.msg-app-btn:hover {
+  background: #e2e8f0;
+}
+
+.close-modal-btn {
+  background: #0f172a;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.4rem;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media print {
+  body { background: #ffffff; padding: 0.5rem; }
+  .scoreboard, .bottom-buttons, .listen-full-btn, .speed-toggle, .share-modal-backdrop, .word-bank { display: none !important; }
+  .article-box, .exercise-card, .bottom-actions-wrap { box-shadow: none; border: 1px solid #cbd5e1; break-inside: avoid; }
+}
+
+@media (max-width: 640px) {
+  body { padding: 1.25rem 0.75rem 4rem 0.75rem; }
+  header h1 { font-size: 1.65rem; }
+  .article-box, .exercise-card { padding: 1.35rem 1rem; border-radius: 18px; }
+  .story-text { font-size: 1.22rem; line-height: 2.35; }
+  .clickable-word { padding: 0px 5px; border-bottom-width: 2px; }
+  .example-row { flex-direction: column; align-items: stretch; gap: 0.6rem; }
+  .sentence-line { flex: 1 1 auto; font-size: 1.12rem; flex-wrap: wrap; }
+  .write-input { width: 100%; max-width: 100%; font-size: 16px; margin: 4px 0; }
+  .action-group { justify-content: flex-end; }
+  .bottom-buttons { flex-direction: column; }
+  .btn-show-score, .btn-send-pdf { width: 100%; justify-content: center; }
+}
+</style>
+</head>
+<body>
+
+<div class="author-signature">
+  <a class="author-badge" href="https://t.me" target="_blank" rel="noopener noreferrer">✍️ Автор: Молуд Атмани</a>
+</div>
+
+<header>
+  <h1>يَوْمٌ مَشْغُولٌ فِي حَيَاةِ يُوسُفَ</h1>
+  <p class="ar-sub">اِضْغَطْ عَلَى أَيِّ كَلِمَةٍ فِي النَّصِّ لِسَمَاعِ نُطْقِهَا، ثُمَّ أَكْمِلِ التَّمَارِينَ الخَمْسَةَ وَتَحَقَّقْ مِنْ نَتِيجَتِكَ فِي الأَسْفَلِ.</p>
+</header>
+
+<main>
+  <!-- SINGLE READING TEXT WITH ICONS -->
+  <section class="article-box">
+    <div class="article-top">
+      <h2>يَوْمٌ مَشْغُولٌ فِي حَيَاةِ يُوسُفَ</h2>
+      <div class="audio-controls">
+        <div class="speed-toggle" role="group" aria-label="سُرْعَةُ القِرَاءَةِ">
+          <button type="button" class="speed-btn active" id="speed-072" onclick="setSpeechRate(0.72)">0.72x</button>
+          <button type="button" class="speed-btn" id="speed-092" onclick="setSpeechRate(0.92)">0.92x</button>
+        </div>
+        <button type="button" class="listen-full-btn" id="listen-full-btn" onclick="toggleFullStory()">🔊 اِسْتَمِعْ إِلَى النَّصِّ</button>
+      </div>
+    </div>
+
+    <div class="legend-row">
+      <span class="legend-badge" style="background: var(--pos-bg); color: var(--pos-text);">الفِعْلُ المَاضِي</span>
+      <span class="legend-badge" style="background: var(--adj-bg); color: var(--adj-text);">الزَّمَانُ وَالصِّفَةُ</span>
+    </div>
+
+    <div class="story-text" id="reading-passage">
+      <p>
+        <span class="emoji-spacer">📅</span><span class="ps-adj">أَمْسِ</span>، كَانَ <span class="ps-adj">يَوْمًا</span> طَوِيلًا وَمُمْتِعًا فِي حَيَاةِ يُوسُفَ. فِي <span class="emoji-spacer">🌅</span><span class="ps-adj">الصَّبَاحِ</span> البَاكِرِ، رَنَّ <span class="emoji-spacer">⏰</span>المُنَبِّهُ بِصَوْتٍ عَالٍ، فَـ<span class="ps-verb">اِسْتَيْقَظَ</span> يُوسُفُ مُتَأَخِّرًا قَلِيلًا! <span class="ps-verb">نَهَضَ</span> مِنَ <span class="emoji-spacer">🛏️</span>السَّرِيرِ بِسُرْعَةٍ، وَدَخَلَ الحَمَّامَ حَيْثُ <span class="emoji-spacer">🧼</span><span class="ps-verb">غَسَلَ</span> وَجْهَهُ بِالمَاءِ البَارِدِ، وَ<span class="emoji-spacer">🪥</span><span class="ps-verb">نَظَّفَ</span> أَسْنَانَهُ جَيِّدًا. بَعْدَ ذَلِكَ، <span class="emoji-spacer">👕</span><span class="ps-verb">لَبِسَ</span> قَمِيصَهُ الأَزْرَقَ وَحِذَاءَهُ، وَ<span class="ps-verb">أَصْبَحَ</span> <span class="emoji-spacer">🎒</span><span class="ps-adj">جَاهِزًا</span> لِلْخُرُوجِ.
+      </p>
+      <p>
+        عِنْدَمَا نَزَلَ إِلَى المَطْبَخِ، شَعَرَ أَنَّهُ <span class="emoji-spacer">🍽️</span><span class="ps-adj">جَائِعٌ</span> وَ<span class="emoji-spacer">💧</span><span class="ps-adj">عَطْشَانُ</span> جِدًّا بَعْدَ النَّوْمِ. كَانَتْ عَائِلَتُهُ تَجْلِسُ حَوْلَ طَاوِلَةِ <span class="emoji-spacer">🍳</span>الفُطُورِ الغَنِيَّةِ. <span class="ps-verb">أَكَلَتْ</span> <span class="emoji-spacer">👩🏽</span>وَالِدَتُهُ قِطْعَةً مِنَ <span class="emoji-spacer">🍞</span>الخُبْزِ مَعَ <span class="emoji-spacer">🍯</span>العَسَلِ، أَمَّا أَخَوَاهُ الصَّغِيرَانِ <span class="emoji-spacer">👦🏽👦🏽</span>عُمَرُ وَزَيْدٌ فَـ<span class="ps-verb">أَكَلَا</span> البَيْضَ وَالجُبْنَ، وَأُخْتَاهُ <span class="emoji-spacer">👧🏽👧🏽</span>لَيْلَى وَمَرْيَمُ <span class="ps-verb">أَكَلَتَا</span> <span class="emoji-spacer">🍎</span>التُّفَّاحَ الأَحْمَرَ. جَلَسَ يُوسُفُ مَعَهُمْ، فَـ<span class="ps-verb">أَكَلَ</span> الفُطُورَ اللَّذِيذَ وَ<span class="ps-verb">شَرِبَ</span> كُوبًا كَبِيرًا مِنَ <span class="emoji-spacer">🍵</span>الشَّايِ الدَّافِئِ.
+      </p>
+      <p>
+        فَجْأَةً، <span class="ps-verb">نَظَرَ</span> يُوسُفُ إِلَى <span class="emoji-spacer">⌚</span>سَاعَةِ يَدٍ فِضِّيَّةٍ فِي مِعْصَمِهِ، فَرَأَى أَنَّ السَّاعَةَ الثَّامِنَةُ إِلَّا رُبْعًا! <span class="ps-verb">أَخَذَ</span> <span class="emoji-spacer">💼</span>حَقِيبَتَهُ الجِلْدِيَّةَ وَمَفَاتِيحَ <span class="emoji-spacer">🚗</span>السَّيَّارَةِ، وَ<span class="emoji-spacer">🏃🏽‍♂️</span><span class="ps-verb">أَسْرَعَ</span> نَحْوَ البَابِ مُوَدِّعًا أُسْرَتَهُ. وَبِفَضْلِ سُرْعَتِهِ، <span class="ps-verb">وَصَلَ</span> يُوسُفُ إِلَى مَكْتَبِهِ فِي <span class="emoji-spacer">🏢</span>العَمَلِ قَبْلَ الِاجْتِمَاعِ بِخَمْسِ دَقَائِقَ فَقَطْ.
+      </p>
+      <p>
+        فِي الظُّهْرِ، حَانَ وَقْتُ <span class="emoji-spacer">☕</span><span class="ps-adj">اِسْتِرَاحَةٍ</span> هَادِئَةٍ بَعْدَ سَاعَاتٍ مِنَ الجُهْدِ. اِجْتَمَعَ المُوَظَّفُونَ فِي مَطْعَمِ الشَّرِكَةِ؛ <span class="emoji-spacer">👨🏽‍👨🏽‍👦🏽</span>الرِّجَالُ <span class="ps-verb">أَكَلُوا</span> <span class="emoji-spacer">🍚</span>الأَرُزَّ وَاللَّحْمَ، وَ<span class="emoji-spacer">👩🏽‍👩🏽‍👧🏽</span>النِّسَاءُ <span class="ps-verb">أَكَلْنَ</span> <span class="emoji-spacer">🥗</span>السَّلَطَةَ الطَّازَجَةَ وَالفَوَاكِهَ، ثُمَّ عَادَ الجَمِيعُ إِلَى أَعْمَالِهِمْ بِنَشَاطٍ وَسَعَادَةٍ.
+      </p>
+    </div>
+  </section>
+
+  <!-- STICKY SCOREBOARD -->
+  <div class="scoreboard">
+    <div class="score-info">الإِجَابَاتُ الصَّحِيحَةُ: <span id="score-count">0</span> / 30</div>
+    <button type="button" class="reset-btn" onclick="resetAll()">↺ إِعَادَةُ التَّمَارِينِ</button>
+  </div>
+
+  <!-- 5 SEQUENTIAL HOMEWORK EXERCISES -->
+  <div class="exercises-stack" id="exercises-stack"></div>
+
+  <!-- BOTTOM ACTIONS -->
+  <section class="bottom-actions-wrap">
+    <div class="final-score-banner" id="final-score-banner">
+      <h3 id="final-score-title">النَّتِيجَةُ النِّهَائِيَّةُ: 0 / 30 (0%)</h3>
+      <p id="final-score-subtitle">الإِجَابَاتُ الخَاطِئَةُ مَشْطُوبَةٌ بِالأَحْمَرِ وَالإِجَابَةُ الصَّحِيحَةُ مَكْتُوبَةٌ بِالأَخْضَرِ.</p>
+    </div>
+
+    <div class="bottom-buttons">
+      <button type="button" class="btn-show-score" onclick="showFinalScore()">📊 Show Score</button>
+      <button type="button" class="btn-send-pdf" onclick="sendAsPdf()">📄 Send Work as PDF</button>
+    </div>
+  </section>
+</main>
+
+<!-- MESSENGER SHARE POPUP MODAL -->
+<div class="share-modal-backdrop" id="share-modal" onclick="closeShareModal(event)">
+  <div class="share-modal" onclick="event.stopPropagation()">
+    <h3>إِرْسَالُ الوَاجِبِ كَمَلَفِّ PDF</h3>
+    <p id="share-modal-desc">مَلَفُّ الوَاجِبِ جَاهِزٌ! اِخْتَرْ تَطْبِيقَ المُحَادَثَةِ أَوِ اضْغَطْ عَلَى حَفْظٍ / طِبَاعَةِ PDF لِإِرْسَالِهِ:</p>
+    <div class="messenger-grid">
+      <a class="msg-app-btn" id="tg-share-link" href="https://t.me" target="_blank" rel="noopener noreferrer">✈️ تِيلِيجْرَام</a>
+      <a class="msg-app-btn" id="wa-share-link" href="https://wa.me" target="_blank" rel="noopener noreferrer">💬 وَاتْسَاب</a>
+      <button type="button" class="msg-app-btn" onclick="window.print()">🖨️ حَفْظٌ / طِبَاعَةُ PDF</button>
+      <button type="button" class="msg-app-btn" onclick="copyScoreSummary()">📋 نَسْخُ النَّتِيجَةِ</button>
+    </div>
+    <button type="button" class="close-modal-btn" onclick="closeShareModal()">إِغْلَاقٌ</button>
+  </div>
+</div>
+
+<script>
+/* ==========================================================================
+   1. SMOOTH ARABIC AUDIO ENGINE (Edge Natural Voice + Chrome/iOS Support)
+   ========================================================================== */
+let cachedArabicVoice = null;
+let currentSpeechRate = 0.72;
+let isPlayingFull = false;
+let pauseTimer = null;
+let playbackSessionId = 0;
+
+function setSpeechRate(rate) {
+  currentSpeechRate = rate;
+  document.getElementById('speed-072').classList.toggle('active', rate === 0.72);
+  document.getElementById('speed-092').classList.toggle('active', rate === 0.92);
+}
+
+function getBestArabicVoice() {
+  if (!('speechSynthesis' in window)) return null;
+  const voices = window.speechSynthesis.getVoices();
+  const arVoices = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith('ar'));
+  if (!arVoices.length) return null;
+
+  // Prefer Microsoft Neural / Online Natural voices or Apple Maged/Salma
+  const naturalVoice = arVoices.find(v =>
+    /natural|neural|online|hamed|zariyah|maged|tariq|salma|enhanced/i.test(v.name)
+  );
+  cachedArabicVoice = naturalVoice || arVoices[0];
+  return cachedArabicVoice;
+}
+
+if ('speechSynthesis' in window) {
+  getBestArabicVoice();
+  window.speechSynthesis.onvoiceschanged = getBestArabicVoice;
+}
+
+const fallbackAudio = new Audio();
+fallbackAudio.preload = 'auto';
+fallbackAudio.referrerPolicy = 'no-referrer';
+
+const preloadAudio = new Audio();
+preloadAudio.preload = 'auto';
+preloadAudio.referrerPolicy = 'no-referrer';
+
+function buildTtsUrl(text) {
+  const host = ['translate', 'google', 'com'].join('.');
+  const params = new URLSearchParams({
+    ie: 'UTF-8',
+    client: 'tw-ob',
+    tl: 'ar',
+    q: text
+  });
+  return 'https://' + host + '/translate_tts?' + params.toString();
+}
+
+function playOnlineArabic(text, onDone, nextText) {
+  const session = playbackSessionId;
+  fallbackAudio.pause();
+
+  fallbackAudio.src = buildTtsUrl(text);
+  fallbackAudio.playbackRate = currentSpeechRate <= 0.75 ? 0.88 : 1.0;
+
+  if (nextText) {
+    preloadAudio.src = buildTtsUrl(nextText);
+    preloadAudio.load();
+  }
+
+  fallbackAudio.onended = () => {
+    if (session === playbackSessionId && onDone) onDone();
+  };
+  fallbackAudio.onerror = () => {
+    if (session === playbackSessionId && onDone) onDone();
+  };
+
+  fallbackAudio.play().catch(() => {
+    if (session === playbackSessionId && onDone) onDone();
+  });
+}
+
+function stopAllAudio() {
+  playbackSessionId++;
+  if (pauseTimer) {
+    clearTimeout(pauseTimer);
+    pauseTimer = null;
+  }
+  fallbackAudio.pause();
+  if ('speechSynthesis' in window && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
+    window.speechSynthesis.cancel();
+  }
+  isPlayingFull = false;
+  const btn = document.getElementById('listen-full-btn');
+  if (btn) {
+    btn.textContent = '🔊 اِسْتَمِعْ إِلَى النَّصِّ';
+    btn.classList.remove('playing');
+  }
+}
+
+function speakArabic(text, onDone, nextText) {
+  const session = playbackSessionId;
+  const isApple = /iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent);
+  const voice = cachedArabicVoice || getBestArabicVoice();
+
+  if ('speechSynthesis' in window && (voice || isApple)) {
+    if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+      window.speechSynthesis.cancel();
+    }
+
+    const utterance = new SpeechSynthesisUtterance(text);
+    if (voice) {
+      utterance.voice = voice;
+      utterance.lang = voice.lang;
+    } else {
+      utterance.lang = 'ar-SA';
+    }
+
+    utterance.rate = currentSpeechRate;
+    utterance.pitch = 1.0;
+    window._activeUtterance = utterance;
+
+    let finished = false;
+    const finish = () => {
+      if (finished) return;
+      finished = true;
+      if (session === playbackSessionId && onDone) onDone();
+    };
+
+    utterance.onend = finish;
+    utterance.onerror = () => {
+      if (finished) return;
+      finished = true;
+      playOnlineArabic(text, onDone, nextText);
+    };
+
+    window.speechSynthesis.speak(utterance);
+  } else {
+    playOnlineArabic(text, onDone, nextText);
+  }
+}
+
+function speakSingleWord(rawWord) {
+  playbackSessionId++;
+  if (pauseTimer) {
+    clearTimeout(pauseTimer);
+    pauseTimer = null;
+  }
+  fallbackAudio.pause();
+  isPlayingFull = false;
+  const btn = document.getElementById('listen-full-btn');
+  if (btn) {
+    btn.textContent = '🔊 اِسْتَمِعْ إِلَى النَّصِّ';
+    btn.classList.remove('playing');
+  }
+
+  const clean = rawWord.replace(/[.,،؛؟!«»—\-_()?"📅🌅⏰🛏️🧼🪥👕🎒🍽️💧🍳👩🏽🍞🍯👦🏽👦🏽👧🏽👧🏽🍎🍵⌚💼🚗🏃🏽‍♂️🏢☕👨🏽‍👨🏽‍👦🏽🍚👩🏽‍👩🏽‍👧🏽🥗]/gu, '').trim();
+  if (!clean) return;
+
+  speakArabic(clean);
+}
+
+function toggleFullStory() {
+  if (isPlayingFull) {
+    stopAllAudio();
+    return;
+  }
+
+  playbackSessionId++;
+  const session = playbackSessionId;
+  if (pauseTimer) {
+    clearTimeout(pauseTimer);
+    pauseTimer = null;
+  }
+
+  isPlayingFull = true;
+  const btn = document.getElementById('listen-full-btn');
+  btn.textContent = '⏹ إِيقَافُ القِرَاءَةِ';
+  btn.classList.add('playing');
+
+  const passage = document.getElementById('reading-passage');
+  const clone = passage.cloneNode(true);
+  clone.querySelectorAll('.emoji-spacer').forEach(el => el.remove());
+  const fullText = clone.textContent.replace(/\s+/g, ' ').trim();
+
+  const rawSentences = fullText.match(/[^.؟!]+[.؟!]?/g) || [fullText];
+  const segments = [];
+
+  rawSentences.forEach(sentence => {
+    const s = sentence.trim();
+    if (!s) return;
+    if (s.length <= 180) {
+      segments.push(s);
+    } else {
+      const subParts = s.match(/[^،؛]+[،؛]?/g) || [s];
+      subParts.forEach(part => {
+        if (part.trim()) segments.push(part.trim());
+      });
+    }
+  });
+
+  let idx = 0;
+
+  function speakNextSegment() {
+    if (!isPlayingFull || session !== playbackSessionId || idx >= segments.length) {
+      if (session === playbackSessionId) stopAllAudio();
+      return;
+    }
+
+    const segment = segments[idx];
+    const nextSegment = segments[idx + 1] || null;
+    const endsSentence = /[.؟!]$/.test(segment);
+
+    speakArabic(segment, () => {
+      if (!isPlayingFull || session !== playbackSessionId) return;
+      idx++;
+      if (idx >= segments.length) {
+        stopAllAudio();
+        return;
+      }
+      pauseTimer = setTimeout(speakNextSegment, endsSentence ? 280 : 100);
+    }, nextSegment);
+  }
+
+  speakNextSegment();
+}
+
+
+/* ==========================================================================
+   2. TRANSFORM READING PASSAGE WORDS INTO 3D CLICKABLE BUTTONS
+   ========================================================================== */
+function build3DReadingWords() {
+  const container = document.getElementById('reading-passage');
+  const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null, false);
+  const textNodes = [];
+  let node;
+
+  while (node = walker.nextNode()) {
+    if (node.parentElement && node.parentElement.classList.contains('emoji-spacer')) continue;
+    if (node.nodeValue.trim().length > 0) {
+      textNodes.push(node);
+    }
+  }
+
+  textNodes.forEach(textNode => {
+    const parent = textNode.parentNode;
+    const parts = textNode.nodeValue.split(/(\s+)/);
+    const frag = document.createDocumentFragment();
+
+    parts.forEach(part => {
+      if (part.trim().length === 0) {
+        frag.appendChild(document.createTextNode(part));
+      } else {
+        const span = document.createElement('span');
+        span.className = 'clickable-word';
+        span.textContent = part;
+
+        span.onclick = (e) => {
+          e.stopPropagation();
+          document.querySelectorAll('.clickable-word').forEach(el => el.classList.remove('active-focus'));
+          span.classList.add('active-focus');
+          speakSingleWord(part);
+        };
+
+        frag.appendChild(span);
+      }
+    });
+
+    parent.replaceChild(frag, textNode);
+  });
+}
+
+document.addEventListener('click', () => {
+  document.querySelectorAll('.clickable-word').forEach(el => el.classList.remove('active-focus'));
+});
+/* ==========================================================================
+   3. 5 CREATIVE A1 HOMEWORK EXERCISES (30 ITEMS, ALL 13 PRONOUNS + VOCAB)
+   ========================================================================== */
+const exercises = [
+  {
+    id: 1,
+    title: "رُوتِينُ يُوسُفَ الصَّبَاحِيُّ",
+    pill: "مُفْرَدَاتُ الدَّرْسِ",
+    pillClass: "pill-pos",
+    instructionAr: "اِخْتَرِ الكَلِمَةَ المُنَاسِبَةَ مِنَ القَائِمَةِ لِإِكْمَالِ رُوتِينِ يُوسُفَ الصَّبَاحِيِّ:",
+    instructionEn: "Choose the correct word from the word bank to complete Yusuf's morning routine.",
+    bank: ["اِسْتَيْقَظَ", "نَهَضَ", "غَسَلَ", "نَظَّفَ", "لَبِسَ", "الفُطُورِ"],
+    items: [
+      { icon: "⏰", before: "فِي الصَّبَاحِ،", hint: "", after: "يُوسُفُ مُتَأَخِّرًا قَلِيلًا.", answer: ["اِسْتَيْقَظَ", "استيقظ"], displayAns: "اِسْتَيْقَظَ", resolved: 'فِي الصَّبَاحِ، <span class="hl-pos">اِسْتَيْقَظَ</span> يُوسُفُ مُتَأَخِّرًا قَلِيلًا.' },
+      { icon: "🛏️", before: "ثُمَّ", hint: "", after: "مِنَ السَّرِيرِ بِسُرْعَةٍ.", answer: ["نَهَضَ", "نهض"], displayAns: "نَهَضَ", resolved: 'ثُمَّ <span class="hl-pos">نَهَضَ</span> مِنَ السَّرِيرِ بِسُرْعَةٍ.' },
+      { icon: "🧼", before: "هُوَ", hint: "", after: "وَجْهَهُ بِالمَاءِ البَارِدِ.", answer: ["غَسَلَ", "غسل"], displayAns: "غَسَلَ", resolved: 'هُوَ <span class="hl-pos">غَسَلَ</span> وَجْهَهُ بِالمَاءِ البَارِدِ.' },
+      { icon: "🪥", before: "وَبَعْدَ ذَلِكَ،", hint: "", after: "أَسْنَانَهُ جَيِّدًا.", answer: ["نَظَّفَ", "نظف"], displayAns: "نَظَّفَ", resolved: 'وَبَعْدَ ذَلِكَ، <span class="hl-pos">نَظَّفَ</span> أَسْنَانَهُ جَيِّدًا.' },
+      { icon: "👕", before: "يُوسُفُ", hint: "", after: "قَمِيصَهُ الأَزْرَقَ وَحِذَاءَهُ.", answer: ["لَبِسَ", "لبس"], displayAns: "لَبِسَ", resolved: 'يُوسُفُ <span class="hl-pos">لَبِسَ</span> قَمِيصَهُ الأَزْرَقَ وَحِذَاءَهُ.' },
+      { icon: "🍳", before: "جَلَسَتِ العَائِلَةُ حَوْلَ طَاوِلَةِ", hint: "", after: "الغَنِيَّةِ.", answer: ["الفُطُورِ", "الفطور", "فطور", "فُطُورٍ"], displayAns: "الفُطُورِ", resolved: 'جَلَسَتِ العَائِلَةُ حَوْلَ طَاوِلَةِ <span class="hl-pos">الفُطُورِ</span> الغَنِيَّةِ.' }
+    ]
+  },
+  {
+    id: 2,
+    title: "مَنْ فَعَلَ ذَلِكَ؟ (ضَمَائِرُ المُتَكَلِّمِ وَالمُخَاطَبِ)",
+    pill: "الضَّمَائِرُ",
+    pillClass: "pill-pro",
+    instructionAr: "اُنْظُرْ إِلَى نِهَايَةِ الفِعْلِ المَاضِي وَاكْتُبِ الضَّمِيرَ المُنَاسِبَ:",
+    instructionEn: "Look at the past-tense verb ending and write the matching personal pronoun.",
+    bank: ["أَنَا", "نَحْنُ", "أَنْتَ", "أَنْتِ", "أَنْتُمَا", "أَنْتُمْ", "أَنْتُنَّ"],
+    items: [
+      { icon: "🙋🏽‍♂️", before: "", hint: "", after: "أَكَلْتُ الفُطُورَ اللَّذِيذَ.", answer: ["أَنَا", "انا"], displayAns: "أَنَا", resolved: '<span class="hl-pro">أَنَا</span> أَكَلْتُ الفُطُورَ اللَّذِيذَ.' },
+      { icon: "👨🏽‍👩🏽‍👧🏽‍👦🏽", before: "", hint: "", after: "أَكَلْنَا مَعًا فِي المَطْبَخِ.", answer: ["نَحْنُ", "نحن"], displayAns: "نَحْنُ", resolved: '<span class="hl-pro">نَحْنُ</span> أَكَلْنَا مَعًا فِي المَطْبَخِ.' },
+      { icon: "🫵🏽👨🏽", before: "هَلْ", hint: "", after: "أَكَلْتَ البَيْضَ يَا عُمَرُ؟", answer: ["أَنْتَ", "انت"], displayAns: "أَنْتَ", resolved: 'هَلْ <span class="hl-pro">أَنْتَ</span> أَكَلْتَ البَيْضَ يَا عُمَرُ؟' },
+      { icon: "🫵🏽👩🏽", before: "هَلْ", hint: "", after: "أَكَلْتِ التُّفَّاحَ يَا لَيْلَى؟", answer: ["أَنْتِ", "انت"], displayAns: "أَنْتِ", resolved: 'هَلْ <span class="hl-pro">أَنْتِ</span> أَكَلْتِ التُّفَّاحَ يَا لَيْلَى؟' },
+      { icon: "👨🏽👩🏽", before: "يَا أَبِي وَيَا أُمِّي، هَلْ", hint: "", after: "أَكَلْتُمَا العَسَلَ؟", answer: ["أَنْتُمَا", "انتما"], displayAns: "أَنْتُمَا", resolved: 'يَا أَبِي وَيَا أُمِّي، هَلْ <span class="hl-pro">أَنْتُمَا</span> أَكَلْتُمَا العَسَلَ؟' },
+      { icon: "👨🏽‍👨🏽‍👦🏽", before: "يَا أَوْلَادُ، هَلْ", hint: "", after: "أَكَلْتُمْ الجُبْنَ؟", answer: ["أَنْتُمْ", "انتم"], displayAns: "أَنْتُمْ", resolved: 'يَا أَوْلَادُ، هَلْ <span class="hl-pro">أَنْتُمْ</span> أَكَلْتُمْ الجُبْنَ؟' }
+    ]
+  },
+  {
+    id: 3,
+    title: "تَصْرِيفُ الفِعْلِ المَاضِي (أَكَلَ)",
+    pill: "التَّصْرِيفُ",
+    pillClass: "pill-pos",
+    instructionAr: "صَرِّفِ الفِعْلَ المَاضِيَ (أَكَلَ) مَعَ الضَّمِيرِ المُنَاسِبِ فِي كُلِّ جُمْلَةٍ:",
+    instructionEn: "Conjugate the past-tense verb (أَكَلَ) to match each pronoun.",
+    bank: ["أَكَلْتُنَّ", "أَكَلَ", "أَكَلَتْ", "أَكَلَا", "أَكَلَتَا", "أَكَلُوا", "أَكَلْنَ"],
+    items: [
+      { icon: "👩🏽‍👩🏽‍👧🏽", before: "يَا بَنَاتُ، هَلْ أَنْتُنَّ", hint: "(أَكَلَ)", after: "الفُطُورَ؟", answer: ["أَكَلْتُنَّ", "اكلتن"], displayAns: "أَكَلْتُنَّ", resolved: 'يَا بَنَاتُ، هَلْ أَنْتُنَّ <span class="hl-pos">أَكَلْتُنَّ</span> الفُطُورَ؟' },
+      { icon: "👨🏽", before: "يُوسُفُ جَائِعٌ، هُوَ", hint: "(أَكَلَ)", after: "الفُطُورَ اللَّذِيذَ.", answer: ["أَكَلَ", "اكل"], displayAns: "أَكَلَ", resolved: 'يُوسُفُ جَائِعٌ، هُوَ <span class="hl-pos">أَكَلَ</span> الفُطُورَ اللَّذِيذَ.' },
+      { icon: "👩🏽", before: "وَالِدَتُهُ هِيَ", hint: "(أَكَلَ)", after: "الخُبْزَ مَعَ العَسَلِ.", answer: ["أَكَلَتْ", "اكلت"], displayAns: "أَكَلَتْ", resolved: 'وَالِدَتُهُ هِيَ <span class="hl-pos">أَكَلَتْ</span> الخُبْزَ مَعَ العَسَلِ.' },
+      { icon: "👦🏽👦🏽", before: "عُمَرُ وَزَيْدٌ، هُمَا", hint: "(أَكَلَ)", after: "البَيْضَ وَالجُبْنَ.", answer: ["أَكَلَا", "اكلا"], displayAns: "أَكَلَا", resolved: 'عُمَرُ وَزَيْدٌ، هُمَا <span class="hl-pos">أَكَلَا</span> البَيْضَ وَالجُبْنَ.' },
+      { icon: "👧🏽👧🏽", before: "لَيْلَى وَمَرْيَمُ، هُمَا", hint: "(أَكَلَ)", after: "التُّفَّاحَ الأَحْمَرَ.", answer: ["أَكَلَتَا", "اكلتا"], displayAns: "أَكَلَتَا", resolved: 'لَيْلَى وَمَرْيَمُ، هُمَا <span class="hl-pos">أَكَلَتَا</span> التُّفَّاحَ الأَحْمَرَ.' },
+      { icon: "👨🏽‍👨🏽‍👦🏽", before: "الرِّجَالُ هُمْ", hint: "(أَكَلَ)", after: "الأَرُزَّ وَاللَّحْمَ.", answer: ["أَكَلُوا", "اكلوا"], displayAns: "أَكَلُوا", resolved: 'الرِّجَالُ هُمْ <span class="hl-pos">أَكَلُوا</span> الأَرُزَّ وَاللَّحْمَ.' }
+    ]
+  },
+  {
+    id: 4,
+    title: "الزَّمَانُ وَالصِّفَاتُ وَالأَسْمَاءُ",
+    pill: "الأَسْمَاءُ وَالصِّفَاتُ",
+    pillClass: "pill-adj",
+    instructionAr: "أَكْمِلِ الجُمَلَ بِالكَلِمَةِ الصَّحِيحَةِ مِنَ القَائِمَةِ:",
+    instructionEn: "Complete each sentence using the correct word from the word bank.",
+    bank: ["أَمْسِ", "الصَّبَاحُ", "جَائِعٌ", "عَطْشَانُ", "جَاهِزًا", "اِسْتِرَاحَةٍ"],
+    items: [
+      { icon: "📅", before: "", hint: "", after: "، كَانَ يَوْمًا طَوِيلًا وَمُمْتِعًا.", answer: ["أَمْسِ", "امس"], displayAns: "أَمْسِ", resolved: '<span class="hl-pos">أَمْسِ</span>، كَانَ يَوْمًا طَوِيلًا وَمُمْتِعًا.' },
+      { icon: "🌅", before: "هَذَا", hint: "", after: "جَمِيلٌ وَمُشْرِقٌ.", answer: ["الصَّبَاحُ", "الصباح", "صَبَاحٌ", "صباح"], displayAns: "الصَّبَاحُ", resolved: 'هَذَا <span class="hl-pos">الصَّبَاحُ</span> جَمِيلٌ وَمُشْرِقٌ.' },
+      { icon: "🍽️", before: "شَعَرَ يُوسُفُ أَنَّهُ", hint: "", after: "بَعْدَ النَّوْمِ.", answer: ["جَائِعٌ", "جائع"], displayAns: "جَائِعٌ", resolved: 'شَعَرَ يُوسُفُ أَنَّهُ <span class="hl-pos">جَائِعٌ</span> بَعْدَ النَّوْمِ.' },
+      { icon: "💧", before: "وَكَانَ", hint: "", after: "جِدًّا، فَشَرِبَ الشَّايَ.", answer: ["عَطْشَانُ", "عطشان", "عَطْشَانَ", "عطشانا"], displayAns: "عَطْشَانُ", resolved: 'وَكَانَ <span class="hl-pos">عَطْشَانُ</span> جِدًّا، فَشَرِبَ الشَّايَ.' },
+      { icon: "🎒", before: "لَبِسَ قَمِيصَهُ وَأَصْبَحَ", hint: "", after: "لِلْخُرُوجِ.", answer: ["جَاهِزًا", "جاهزا", "جَاهِزٌ", "جاهز"], displayAns: "جَاهِزًا", resolved: 'لَبِسَ قَمِيصَهُ وَأَصْبَحَ <span class="hl-pos">جَاهِزًا</span> لِلْخُرُوجِ.' },
+      { icon: "☕", before: "فِي الظُّهْرِ، حَانَ وَقْتُ", hint: "", after: "هَادِئَةٍ.", answer: ["اِسْتِرَاحَةٍ", "استراحة", "الِاسْتِرَاحَةِ", "الاستراحة"], displayAns: "اِسْتِرَاحَةٍ", resolved: 'فِي الظُّهْرِ، حَانَ وَقْتُ <span class="hl-pos">اِسْتِرَاحَةٍ</span> هَادِئَةٍ.' }
+    ]
+  },
+  {
+    id: 5,
+    title: "الذَّهَابُ إِلَى العَمَلِ (مُرَاجَعَةٌ شَامِلَةٌ)",
+    pill: "مُرَاجَعَةُ الدَّرْسِ",
+    pillClass: "pill-pos",
+    instructionAr: "اِخْتَرِ الفِعْلَ المُنَاسِبَ مِنَ القَائِمَةِ لِإِكْمَالِ كُلِّ جُمْلَةٍ:",
+    instructionEn: "Choose the correct verb from the word bank to complete each sentence.",
+    bank: ["شَرِبَ", "نَظَرَ", "أَخَذَ", "أَسْرَعَ", "وَصَلَ", "أَكَلْنَ"],
+    items: [
+      { icon: "🍵", before: "يُوسُفُ", hint: "", after: "كُوبًا كَبِيرًا مِنَ الشَّايِ الدَّافِئِ.", answer: ["شَرِبَ", "شرب"], displayAns: "شَرِبَ", resolved: 'يُوسُفُ <span class="hl-pos">شَرِبَ</span> كُوبًا كَبِيرًا مِنَ الشَّايِ الدَّافِئِ.' },
+      { icon: "👩🏽‍👩🏽‍👧🏽", before: "النِّسَاءُ هُنَّ", hint: "", after: "السَّلَطَةَ الطَّازَجَةَ وَالفَوَاكِهَ.", answer: ["أَكَلْنَ", "اكلن"], displayAns: "أَكَلْنَ", resolved: 'النِّسَاءُ هُنَّ <span class="hl-pos">أَكَلْنَ</span> السَّلَطَةَ الطَّازَجَةَ وَالفَوَاكِهَ.' },
+      { icon: "⌚", before: "فَجْأَةً،", hint: "", after: "يُوسُفُ إِلَى سَاعَةِ يَدٍ فِضِّيَّةٍ.", answer: ["نَظَرَ", "نظر"], displayAns: "نَظَرَ", resolved: 'فَجْأَةً، <span class="hl-pos">نَظَرَ</span> يُوسُفُ إِلَى سَاعَةِ يَدٍ فِضِّيَّةٍ.' },
+      { icon: "💼", before: "ثُمَّ", hint: "", after: "حَقِيبَتَهُ الجِلْدِيَّةَ وَمَفَاتِيحَ السَّيَّارَةِ.", answer: ["أَخَذَ", "اخذ"], displayAns: "أَخَذَ", resolved: 'ثُمَّ <span class="hl-pos">أَخَذَ</span> حَقِيبَتَهُ الجِلْدِيَّةَ وَمَفَاتِيحَ السَّيَّارَةِ.' },
+      { icon: "🏃🏽‍♂️", before: "وَبَعْدَ ذَلِكَ", hint: "", after: "نَحْوَ البَابِ مُوَدِّعًا أُسْرَتَهُ.", answer: ["أَسْرَعَ", "اسرع"], displayAns: "أَسْرَعَ", resolved: 'وَبَعْدَ ذَلِكَ <span class="hl-pos">أَسْرَعَ</span> نَحْوَ البَابِ مُوَدِّعًا أُسْرَتَهُ.' },
+      { icon: "🏢", before: "وَأَخِيرًا،", hint: "", after: "يُوسُفُ إِلَى مَكْتَبِهِ فِي العَمَلِ.", answer: ["وَصَلَ", "وصل"], displayAns: "وَصَلَ", resolved: 'وَأَخِيرًا، <span class="hl-pos">وَصَلَ</span> يُوسُفُ إِلَى مَكْتَبِهِ فِي العَمَلِ.' }
+    ]
+  }
+];
+/* ==========================================================================
+   4. RENDER EXERCISES, SHOW SCORE (RED CROSSED + GREEN), & SEND WORK AS PDF
+   ========================================================================== */
+const solvedItems = new Set();
+let isFinalGraded = false;
+
+function refreshScore() {
+  document.getElementById('score-count').textContent = solvedItems.size;
+}
+
+function renderAllExercises() {
+  const stack = document.getElementById('exercises-stack');
+  stack.innerHTML = exercises.map(ex => {
+    const shuffledBank = ex.bank ? [...ex.bank].sort(() => Math.random() - 0.5) : null;
+    const bankHtml = shuffledBank
+      ? `<div class="word-bank">${shuffledBank.map(w => `<span class="bank-chip">${w}</span>`).join('')}</div>`
+      : '';
+
+    const rowsHtml = ex.items.map((item, idx) => {
+      const uid = `ex-${ex.id}-row-${idx}`;
+      const hintHtml = item.hint ? `<span class="verb-hint">${item.hint}</span>` : '';
+      return `
+        <div class="example-row" id="${uid}">
+          <div class="sentence-line" id="line-${uid}">
+            <span class="ex-icon">${item.icon}</span>
+            <span>
+              ${item.before}
+              <input type="text" class="write-input" id="in-${uid}" placeholder="اُكْتُبْ هُنَا..." onkeydown="if(event.key==='Enter') verifySingle('${uid}', ${ex.id}, ${idx})">
+              ${hintHtml}
+              ${item.after}
+            </span>
+          </div>
+          <div class="action-group">
+            <span class="status-msg" id="msg-${uid}"></span>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    return `
+      <article class="exercise-card">
+        <div class="ex-header">
+          <div class="ex-title-wrap">
+            <span class="ex-badge">التَّمْرِينُ ${ex.id}</span>
+            <h3 class="ex-title">${ex.title}</h3>
+          </div>
+          <span class="form-pill ${ex.pillClass}">${ex.pill}</span>
+        </div>
+        <p class="ex-instruction-ar">${ex.instructionAr}</p>
+        <p class="ex-instruction-en">${ex.instructionEn}</p>
+        ${bankHtml}
+        <div class="examples-column">${rowsHtml}</div>
+      </article>
+    `;
+  }).join('');
+}
+
+function normalizeArabic(s) {
+  return s
+    .trim()
+    .replace(/[\u064B-\u065F\u0670]/g, '')
+    .replace(/[أإآ]/g, 'ا')
+    .replace(/\s+/g, ' ');
+}
+
+function verifySingle(uid, exId, idx) {
+  if (isFinalGraded) return;
+  const ex = exercises.find(e => e.id === exId);
+  const item = ex.items[idx];
+  const row = document.getElementById(uid);
+  const input = document.getElementById(`in-${uid}`);
+  const msg = document.getElementById(`msg-${uid}`);
+  if (!input) return;
+
+  const userVal = normalizeArabic(input.value);
+  const isRight = item.answer.some(ans => normalizeArabic(ans) === userVal);
+
+  if (isRight) {
+    row.classList.remove('incorrect');
+    row.classList.add('correct');
+    msg.textContent = '✓ صَحِيحٌ';
+    msg.className = 'status-msg ok';
+    document.getElementById(`line-${uid}`).innerHTML = `
+      <span class="ex-icon">${item.icon}</span>
+      <span>${item.resolved}</span>
+    `;
+    solvedItems.add(uid);
+    refreshScore();
+  } else {
+    row.classList.remove('correct');
+    row.classList.add('incorrect');
+    msg.textContent = '✕ حَاوِلْ مَرَّةً أُخْرَى';
+    msg.className = 'status-msg err';
+  }
+}
+
+/* Show Score: Wrong answers crossed in red, correct written next in green */
+function showFinalScore() {
+  isFinalGraded = true;
+
+  exercises.forEach(ex => {
+    ex.items.forEach((item, idx) => {
+      const uid = `ex-${ex.id}-row-${idx}`;
+      if (solvedItems.has(uid)) return;
+
+      const row = document.getElementById(uid);
+      const input = document.getElementById(`in-${uid}`);
+      const msg = document.getElementById(`msg-${uid}`);
+      const rawUser = input ? input.value.trim() : '';
+      const userVal = normalizeArabic(rawUser);
+      const isRight = item.answer.some(ans => normalizeArabic(ans) === userVal);
+
+      if (isRight) {
+        row.classList.remove('incorrect');
+        row.classList.add('correct');
+        msg.textContent = '✓ صَحِيحٌ';
+        msg.className = 'status-msg ok';
+        document.getElementById(`line-${uid}`).innerHTML = `
+          <span class="ex-icon">${item.icon}</span>
+          <span>${item.resolved}</span>
+        `;
+        solvedItems.add(uid);
+      } else {
+        row.classList.remove('correct');
+        row.classList.add('incorrect');
+        msg.textContent = '✕ خَطَأٌ';
+        msg.className = 'status-msg err';
+        const shownWrong = rawUser ? rawUser : '(فَارِغٌ)';
+        document.getElementById(`line-${uid}`).innerHTML = `
+          <span class="ex-icon">${item.icon}</span>
+          <span>
+            ${item.before}
+            <span class="wrong-crossed">${escapeHtml(shownWrong)}</span>
+            <span class="right-correction">${escapeHtml(item.displayAns)}</span>
+            ${item.after}
+          </span>
+        `;
+      }
+    });
+  });
+
+  refreshScore();
+  const total = 30;
+  const score = solvedItems.size;
+  const pct = Math.round((score / total) * 100);
+
+  const banner = document.getElementById('final-score-banner');
+  document.getElementById('final-score-title').textContent = `النَّتِيجَةُ النِّهَائِيَّةُ: ${score} / ${total} (${pct}%)`;
+  banner.classList.add('visible');
+  banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function escapeHtml(text) {
+  const div = document.createElement('div');
+  div.textContent = text;
+  return div.innerHTML;
+}
+
+/* Generate real PDF binary using Unicode UTF-16BE hex strings */
+function toPdfHex(str) {
+  let hex = 'FEFF';
+  for (let i = 0; i < str.length; i++) {
+    hex += str.charCodeAt(i).toString(16).padStart(4, '0').toUpperCase();
+  }
+  return '<' + hex + '>';
+}
+
+function createArabicPdfBlob(lines) {
+  let contentStream = 'BT\n/F1 13 Tf\n50 785 Td\n';
+  lines.forEach((line, i) => {
+    if (i === 1) contentStream += '/F1 10 Tf\n';
+    contentStream += toPdfHex(line) + ' Tj\n0 -16 Td\n';
+  });
+  contentStream += 'ET';
+
+  const objects = [];
+  objects.push('1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj');
+  objects.push('2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj');
+  objects.push('3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 830] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj');
+  objects.push('4 0 obj << /Length ' + contentStream.length + ' >> stream\n' + contentStream + '\nendstream endobj');
+  objects.push('5 0 obj  endobj');
+  objects.push('6 0 obj  /DW 500 >> endobj');
+
+  let pdf = '%PDF-1.4\n';
+  const offsets = [];
+  objects.forEach(obj => {
+    offsets.push(pdf.length);
+    pdf += obj + '\n';
+  });
+  const xrefPos = pdf.length;
+  pdf += 'xref\n0 ' + (objects.length + 1) + '\n0000000000 65535 f \n';
+  for (let i = 1; i <= objects.length; i++) {
+    pdf += String(offsets[i]).padStart(10, '0') + ' 00000 n \n';
+  }
+  pdf += 'trailer << /Size ' + (objects.length + 1) + ' /Root 1 0 R >>\nstartxref\n' + xrefPos + '\n%%EOF';
+  return new Blob([pdf], { type: 'application/pdf' });
+}
+
+/* Send Work as PDF: grades homework, builds PDF, and opens student's messengers */
+async function sendAsPdf() {
+  if (!isFinalGraded) {
+    showFinalScore();
+  }
+
+  const total = 30;
+  const score = solvedItems.size;
+  const pct = Math.round((score / total) * 100);
+  const summaryText = `نَتِيجَةُ الوَاجِبِ المَنْزِلِيِّ (يَوْمٌ مَشْغُولٌ فِي حَيَاةِ يُوسُفَ): ${score} / ${total} (${pct}%)`;
+
+  const pdfLines = [
+    'يَوْمٌ مَشْغُولٌ فِي حَيَاةِ يُوسُفَ — الوَاجِبُ المَنْزِلِيُّ',
+    `النَّتِيجَةُ النِّهَائِيَّةُ: ${score} / ${total} (${pct}%) — Автор: Молуд Атмани`,
+    '------------------------------------------------------------'
+  ];
+
+  exercises.forEach(ex => {
+    pdfLines.push(`التَّمْرِينُ ${ex.id}: ${ex.title}`);
+    ex.items.forEach((item, idx) => {
+      const uid = `ex-${ex.id}-row-${idx}`;
+      const status = solvedItems.has(uid) ? '[✓]' : '[✕]';
+      const cleanSentence = item.resolved.replace(/<[^>]+>/g, '');
+      pdfLines.push(`  ${status} ${cleanSentence}`);
+    });
+  });
+
+  const pdfBlob = createArabicPdfBlob(pdfLines);
+  const pdfFile = new File([pdfBlob], 'Arabic-A1-Homework-Yusuf.pdf', { type: 'application/pdf' });
+
+  const encodedMsg = encodeURIComponent(summaryText);
+  document.getElementById('tg-share-link').href = 'https://t.me' + encodedMsg;
+  document.getElementById('wa-share-link').href = 'https://wa.me' + encodedMsg;
+
+  if (navigator.canShare && navigator.canShare({ files: [pdfFile] })) {
+    try {
+      await navigator.share({
+        title: 'الوَاجِبُ المَنْزِلِيُّ — يَوْمٌ مَشْغُولٌ فِي حَيَاةِ يُوسُفَ',
+        text: summaryText,
+        files: [pdfFile]
+      });
+      return;
+    } catch (err) {
+      // Fall back to download + messenger modal
+    }
+  }
+
+  const url = URL.createObjectURL(pdfBlob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'Arabic-A1-Homework-Yusuf.pdf';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(url), 4000);
+
+  document.getElementById('share-modal-desc').textContent =
+    `نَتِيجَتُكَ هِيَ ${score} / ${total} (${pct}%). تَمَّ حَفْظُ مَلَفِّ PDF — اِخْتَرْ تَطْبِيقَ المُحَادَثَةِ أَوِ اضْغَطْ عَلَى حَفْظٍ / طِبَاعَةِ PDF لِإِرْسَالِهِ:`;
+  document.getElementById('share-modal').classList.add('open');
+}
+
+function closeShareModal() {
+  document.getElementById('share-modal').classList.remove('open');
+}
+
+function copyScoreSummary() {
+  const score = solvedItems.size;
+  const pct = Math.round((score / 30) * 100);
+  const text = `نَتِيجَةُ الوَاجِبِ المَنْزِلِيِّ (يَوْمٌ مَشْغُولٌ فِي حَيَاةِ يُوسُفَ): ${score} / 30 (${pct}%)`;
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText(text);
+  }
+  alert('تَمَّ النَّسْخُ: ' + text);
+}
+
+function resetAll() {
+  stopAllAudio();
+  isFinalGraded = false;
+  solvedItems.clear();
+  refreshScore();
+  document.getElementById('final-score-banner').classList.remove('visible');
+  renderAllExercises();
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  build3DReadingWords();
+  renderAllExercises();
+  if ('speechSynthesis' in window) {
+    getBestArabicVoice();
+  }
+});
+
+</script>
+</body>
+</html>
